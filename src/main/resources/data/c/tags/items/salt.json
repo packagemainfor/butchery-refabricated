@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "butchery:salt",
+    {
+      "id": "#c:salt",
+      "required": false
+    }
+  ]
+}

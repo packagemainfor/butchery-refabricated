@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "butchery",
+  "version": "${version}",
+  "name": "Butchery",
+  "description": "Realistically butcher everything in Minecraft!",
+  "authors": [
+    "Jmods"
+  ],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.mcreator.butchery.ButcheryMod"
+    ],
+    "client": [
+      "net.mcreator.butchery.client.ButcheryModClient"
+    ],
+    "jei_mod_plugin": [
+      "net.mcreator.butchery.init.ButcheryModJeiPlugin",
+      "net.mcreator.butchery.init.ButcheryModJeiInformation",
+      "net.mcreator.butchery.init.ButcheryModBrewingRecipes"
+    ]
+  },
+  "accessWidener": "butchery.classtweaker",
+  "mixins": [
+    "butchery.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

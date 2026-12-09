@@ -1,0 +1,39 @@
+# Gradle / build output
+build/
+out/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Dev run directory (world saves, options.txt, logs, screenshots)
+run/
+
+# Logs and crash reports
+*.log
+hs_err_pid*
+replay_pid*
+crash-reports/
+
+# Jars produced by the build (keep the wrapper jar)
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local config and secrets
+*.local
+.env
+.env.*
+
+# Screenshots
+screenshots/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+.DS_Store
+Thumbs.db

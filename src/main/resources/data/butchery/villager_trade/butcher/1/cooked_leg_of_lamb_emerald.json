@@ -1,0 +1,12 @@
+{
+  "gives": {
+    "id": "minecraft:emerald"
+  },
+  "max_uses": 10.0,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 1.0,
+    "id": "butchery:cooked_leg_of_lamb"
+  },
+  "xp": 5.0
+}

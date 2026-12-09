@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Realistically butcher everything in Minecraft!",
+    "min_format": [88, 0],
+    "max_format": [107, 1]
+  }
+}
