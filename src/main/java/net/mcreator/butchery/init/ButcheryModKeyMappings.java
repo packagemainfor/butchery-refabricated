@@ -3,7 +3,7 @@
  */
 package net.mcreator.butchery.init;
 
-import org.lwjgl.glfw.GLFW;
+
 
 import net.neoforged.neoforge.client.network.ClientPacketDistributor;
 import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
@@ -21,7 +21,7 @@ import net.mcreator.butchery.network.EvokermaskpressMessage;
 
 @EventBusSubscriber(Dist.CLIENT)
 public class ButcheryModKeyMappings {
-	public static final KeyMapping EVOKERMASKPRESS = new KeyMapping("key.butchery.evokermaskpress", com.mojang.blaze3d.platform.InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_C, KeyMapping.Category.MISC) {
+	public static final KeyMapping EVOKERMASKPRESS = new KeyMapping("key.butchery.evokermaskpress", com.mojang.blaze3d.platform.InputConstants.Type.KEYBOARD, com.mojang.blaze3d.platform.InputConstants.getKey("key.keyboard.c").getValue(), KeyMapping.Category.MISC) {
 		private boolean isDownOld = false;
 
 		@Override
@@ -34,7 +34,7 @@ public class ButcheryModKeyMappings {
 			isDownOld = isDown;
 		}
 	};
-	public static final KeyMapping PILLAGERNOSEPRESS = new KeyMapping("key.butchery.pillagernosepress", com.mojang.blaze3d.platform.InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_C, KeyMapping.Category.MISC) {
+	public static final KeyMapping PILLAGERNOSEPRESS = new KeyMapping("key.butchery.pillagernosepress", com.mojang.blaze3d.platform.InputConstants.Type.KEYBOARD, com.mojang.blaze3d.platform.InputConstants.getKey("key.keyboard.c").getValue(), KeyMapping.Category.MISC) {
 		private boolean isDownOld = false;
 
 		@Override
@@ -47,7 +47,7 @@ public class ButcheryModKeyMappings {
 			isDownOld = isDown;
 		}
 	};
-	public static final KeyMapping VINDICATORNOSEPRESS = new KeyMapping("key.butchery.vindicatornosepress", com.mojang.blaze3d.platform.InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_C, KeyMapping.Category.MISC) {
+	public static final KeyMapping VINDICATORNOSEPRESS = new KeyMapping("key.butchery.vindicatornosepress", com.mojang.blaze3d.platform.InputConstants.Type.KEYBOARD, com.mojang.blaze3d.platform.InputConstants.getKey("key.keyboard.c").getValue(), KeyMapping.Category.MISC) {
 		private boolean isDownOld = false;
 
 		@Override

@@ -15,7 +15,7 @@ public class BottleofbloodPlayerFinishesUsingItemProcedure {
 			return;
 		if (entity instanceof Player _player) {
 			ItemStack _stktoremove = new ItemStack(ButcheryModItems.BOTTLE_OF_BLOOD.get());
-			_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+			_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 		}
 		if (entity instanceof Player _player) {
 			ItemStack _setstack = new ItemStack(Items.GLASS_BOTTLE).copy();

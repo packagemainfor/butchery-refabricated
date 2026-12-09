@@ -59,7 +59,7 @@ public class MediummagmacutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				world.setBlock(BlockPos.containing(x, y, z), Blocks.AIR.defaultBlockState(), 3);
 				world.levelEvent(2001, BlockPos.containing(x, y, z), Block.getId(ButcheryModBlocks.MEDIUM_MAGMA_CUBE_CARCASS.get().defaultBlockState()));
 				if (world instanceof Level _level) {

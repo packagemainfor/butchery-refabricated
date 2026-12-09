@@ -67,7 +67,7 @@ public class TurtlecutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						int _value = 9;
 						BlockPos _pos = BlockPos.containing(x, y, z);
@@ -109,7 +109,7 @@ public class TurtlecutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						int _value = 10;
 						BlockPos _pos = BlockPos.containing(x, y, z);
@@ -196,7 +196,7 @@ public class TurtlecutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						int _value = 11;
 						BlockPos _pos = BlockPos.containing(x, y, z);
@@ -283,7 +283,7 @@ public class TurtlecutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						int _value = 12;
 						BlockPos _pos = BlockPos.containing(x, y, z);
@@ -370,7 +370,7 @@ public class TurtlecutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						int _value = 13;
 						BlockPos _pos = BlockPos.containing(x, y, z);
@@ -457,7 +457,7 @@ public class TurtlecutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						int _value = 14;
 						BlockPos _pos = BlockPos.containing(x, y, z);
@@ -544,7 +544,7 @@ public class TurtlecutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						int _value = 15;
 						BlockPos _pos = BlockPos.containing(x, y, z);
@@ -631,7 +631,7 @@ public class TurtlecutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						int _value = 16;
 						BlockPos _pos = BlockPos.containing(x, y, z);
@@ -718,7 +718,7 @@ public class TurtlecutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					world.setBlock(BlockPos.containing(x, y, z), Blocks.AIR.defaultBlockState(), 3);
 					world.levelEvent(2001, BlockPos.containing(x, y, z), Block.getId(ButcheryModBlocks.DRAINED_TURTLE_CARCASS.get().defaultBlockState()));
 					if (world instanceof Level _level) {

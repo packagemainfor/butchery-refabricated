@@ -3,11 +3,11 @@ package net.mcreator.butchery.compat;
 import java.util.ArrayList;
 import java.util.List;
 
-import net.fabricmc.api.EnvType;
-import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
+
+
 import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
-import net.fabricmc.loader.api.FabricLoader;
+
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.PacketFlow;
@@ -17,7 +17,7 @@ import net.neoforged.neoforge.network.handling.IPayloadHandler;
 
 /** Registers MCreator's CustomPacketPayload messages with Fabric networking. */
 public final class NetworkBridge {
-	private record Entry<T extends CustomPacketPayload>(CustomPacketPayload.Type<T> type,
+	public record Entry<T extends CustomPacketPayload>(CustomPacketPayload.Type<T> type,
 			StreamCodec<? super RegistryFriendlyByteBuf, T> codec,
 			IPayloadHandler<T> serverHandler,
 			IPayloadHandler<T> clientHandler) {
@@ -35,6 +35,10 @@ public final class NetworkBridge {
 		ENTRIES.add(new Entry<>(type, codec, serverHandler, clientHandler));
 	}
 
+	public static java.util.List<Entry<?>> getEntries() {
+		return ENTRIES;
+	}
+
 	@SuppressWarnings({ "unchecked", "rawtypes" })
 	public static void registerCommon() {
 		for (Entry entry : ENTRIES) {
@@ -48,17 +52,5 @@ public final class NetworkBridge {
 		}
 	}
 
-	@SuppressWarnings({ "unchecked", "rawtypes" })
-	public static void registerClient() {
-		if (FabricLoader.getInstance().getEnvironmentType() != EnvType.CLIENT) {
-			return;
-		}
-		for (Entry entry : ENTRIES) {
-			ClientPlayNetworking.registerGlobalReceiver(entry.type(), (payload, context) -> {
-				IPayloadHandler handler = entry.clientHandler();
-				handler.handle(payload, new net.neoforged.neoforge.network.handling.PayloadContext(
-						PacketFlow.CLIENTBOUND, context.player(), context.player().connection.connection));
-			});
-		}
-	}
+
 }

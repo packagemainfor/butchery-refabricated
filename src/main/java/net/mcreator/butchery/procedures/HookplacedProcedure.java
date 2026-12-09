@@ -67,7 +67,7 @@ public class HookplacedProcedure {
 							}
 						}
 						if (entity instanceof LivingEntity _entity)
-							_entity.swing(InteractionHand.MAIN_HAND, true);
+							_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 						world.setBlock(new BlockPos(
 								entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getX(),
 								entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getY(),
@@ -81,7 +81,7 @@ public class HookplacedProcedure {
 						if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.HOOK.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						}
 					}
@@ -106,7 +106,7 @@ public class HookplacedProcedure {
 							}
 						}
 						if (entity instanceof LivingEntity _entity)
-							_entity.swing(InteractionHand.MAIN_HAND, true);
+							_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 						world.setBlock(new BlockPos(
 								entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getX(),
 								entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getY(),
@@ -120,7 +120,7 @@ public class HookplacedProcedure {
 						if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.HOOK.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						}
 					}
@@ -145,7 +145,7 @@ public class HookplacedProcedure {
 							}
 						}
 						if (entity instanceof LivingEntity _entity)
-							_entity.swing(InteractionHand.MAIN_HAND, true);
+							_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 						world.setBlock(new BlockPos(
 								entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getX() - 1,
 								entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getY(),
@@ -159,7 +159,7 @@ public class HookplacedProcedure {
 						if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.HOOK.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						}
 					}
@@ -184,7 +184,7 @@ public class HookplacedProcedure {
 							}
 						}
 						if (entity instanceof LivingEntity _entity)
-							_entity.swing(InteractionHand.MAIN_HAND, true);
+							_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 						world.setBlock(new BlockPos(
 								entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getX() + 1,
 								entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getY(),
@@ -198,7 +198,7 @@ public class HookplacedProcedure {
 						if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.HOOK.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						}
 					}
@@ -208,7 +208,7 @@ public class HookplacedProcedure {
 						_cancellable.setCanceled(true);
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if ((entity.getDirection()) == Direction.NORTH) {
 						if ((world.getBlockState(BlockPos.containing(x, y - 1, z))).getBlock() == Blocks.AIR) {
 							if (world instanceof Level _level) {
@@ -238,7 +238,7 @@ public class HookplacedProcedure {
 							if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 								if (entity instanceof Player _player) {
 									ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.HOOK.get());
-									_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+									_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 								}
 							}
 						}
@@ -271,7 +271,7 @@ public class HookplacedProcedure {
 							if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 								if (entity instanceof Player _player) {
 									ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.HOOK.get());
-									_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+									_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 								}
 							}
 						}
@@ -304,7 +304,7 @@ public class HookplacedProcedure {
 							if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 								if (entity instanceof Player _player) {
 									ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.HOOK.get());
-									_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+									_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 								}
 							}
 						}
@@ -337,7 +337,7 @@ public class HookplacedProcedure {
 							if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 								if (entity instanceof Player _player) {
 									ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.HOOK.get());
-									_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+									_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 								}
 							}
 						}
@@ -349,7 +349,7 @@ public class HookplacedProcedure {
 				}
 				if ((entity.getDirection()) == Direction.NORTH) {
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						BlockPos _bp = BlockPos.containing(x, y, z);
 						BlockState _bs = ButcheryModBlocks.HOOK.get().defaultBlockState();
@@ -384,12 +384,12 @@ public class HookplacedProcedure {
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.HOOK.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				} else if ((entity.getDirection()) == Direction.EAST) {
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						BlockPos _bp = BlockPos.containing(x, y, z);
 						BlockState _bs = ButcheryModBlocks.HOOK.get().defaultBlockState();
@@ -424,12 +424,12 @@ public class HookplacedProcedure {
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.HOOK.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				} else if ((entity.getDirection()) == Direction.SOUTH) {
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						BlockPos _bp = BlockPos.containing(x, y, z);
 						BlockState _bs = ButcheryModBlocks.HOOK.get().defaultBlockState();
@@ -464,12 +464,12 @@ public class HookplacedProcedure {
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.HOOK.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				} else if ((entity.getDirection()) == Direction.WEST) {
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						BlockPos _bp = BlockPos.containing(x, y, z);
 						BlockState _bs = ButcheryModBlocks.HOOK.get().defaultBlockState();
@@ -504,7 +504,7 @@ public class HookplacedProcedure {
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.HOOK.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}

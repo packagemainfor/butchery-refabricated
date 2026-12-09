@@ -70,7 +70,7 @@ public class HangingchickencutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						int _value = 2;
 						BlockPos _pos = BlockPos.containing(x, y, z);
@@ -112,7 +112,7 @@ public class HangingchickencutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						int _value = 4;
 						BlockPos _pos = BlockPos.containing(x, y, z);
@@ -257,7 +257,7 @@ public class HangingchickencutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					world.setBlock(BlockPos.containing(x, y, z), Blocks.AIR.defaultBlockState(), 3);
 					world.levelEvent(2001, BlockPos.containing(x, y, z), Block.getId(ButcheryModBlocks.DRAINED_CHICKEN_CARCASS.get().defaultBlockState()));
 					if (world instanceof Level _level) {
@@ -693,7 +693,7 @@ public class HangingchickencutupProcedure {
 							}
 						}
 						if (entity instanceof LivingEntity _entity)
-							_entity.swing(InteractionHand.MAIN_HAND, true);
+							_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					} else if (getBlockNBTNumber(world, BlockPos.containing(x, y, z), "pluckedFeathers") == 1) {
 						if (!world.isClientSide()) {
 							BlockPos _bp = BlockPos.containing(x, y, z);
@@ -774,7 +774,7 @@ public class HangingchickencutupProcedure {
 							}
 						}
 						if (entity instanceof LivingEntity _entity)
-							_entity.swing(InteractionHand.MAIN_HAND, true);
+							_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					} else if (getBlockNBTNumber(world, BlockPos.containing(x, y, z), "pluckedFeathers") == 2) {
 						if (!world.isClientSide()) {
 							BlockPos _bp = BlockPos.containing(x, y, z);
@@ -855,7 +855,7 @@ public class HangingchickencutupProcedure {
 							}
 						}
 						if (entity instanceof LivingEntity _entity)
-							_entity.swing(InteractionHand.MAIN_HAND, true);
+							_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					} else if (getBlockNBTNumber(world, BlockPos.containing(x, y, z), "pluckedFeathers") == 3) {
 						if (!world.isClientSide()) {
 							BlockPos _bp = BlockPos.containing(x, y, z);
@@ -929,7 +929,7 @@ public class HangingchickencutupProcedure {
 							});
 						}
 						if (entity instanceof LivingEntity _entity)
-							_entity.swing(InteractionHand.MAIN_HAND, true);
+							_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 						{
 							int _value = 3;
 							BlockPos _pos = BlockPos.containing(x, y, z);

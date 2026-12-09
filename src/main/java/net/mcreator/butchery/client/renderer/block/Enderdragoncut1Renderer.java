@@ -64,13 +64,13 @@ public class Enderdragoncut1Renderer implements BlockEntityRenderer<Enderdragonc
 		switch (facing) {
 			case NORTH -> {
 			}
-			case EAST -> poseStack.mulPose(Axis.YP.rotationDegrees(90));
-			case WEST -> poseStack.mulPose(Axis.YP.rotationDegrees(-90));
-			case SOUTH -> poseStack.mulPose(Axis.YP.rotationDegrees(180));
+			case EAST -> poseStack.mulPose(new org.joml.Matrix4f().rotation(Axis.YP.rotationDegrees(90)));
+			case WEST -> poseStack.mulPose(new org.joml.Matrix4f().rotation(Axis.YP.rotationDegrees(-90)));
+			case SOUTH -> poseStack.mulPose(new org.joml.Matrix4f().rotation(Axis.YP.rotationDegrees(180)));
 		}
 		poseStack.translate(0, -1, 0);
 		model.setupBlockEntityAnim(null, renderState.living);
-		renderer.submitModel(model, renderState.living, poseStack, RenderTypes.entityCutout(texture), renderState.lightCoords, 0, -1, renderState.breakProgress);
+		renderer.submitModel(model, renderState.living, poseStack, RenderTypes.entityCutout(texture), renderState.lightCoords, 0, -1);
 		poseStack.popPose();
 	}
 

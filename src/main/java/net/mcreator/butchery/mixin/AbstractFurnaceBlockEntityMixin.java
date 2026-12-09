@@ -2,7 +2,7 @@ package net.mcreator.butchery.mixin;
 
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.entity.AbstractFurnaceBlockEntity;
-import net.minecraft.world.level.block.entity.FuelValues;
+
 import net.neoforged.neoforge.event.furnace.FurnaceFuelBurnTimeEvent;
 
 import org.spongepowered.asm.mixin.Mixin;
@@ -16,7 +16,7 @@ import net.mcreator.butchery.compat.EventBus;
 @Mixin(AbstractFurnaceBlockEntity.class)
 public class AbstractFurnaceBlockEntityMixin {
 	@Inject(method = "getBurnDuration", at = @At("HEAD"), cancellable = true)
-	private void butchery$fuelBurnTime(FuelValues fuelValues, ItemStack itemStack, CallbackInfoReturnable<Integer> cir) {
+	private void butchery$fuelBurnTime(net.minecraft.server.level.ServerLevel level, ItemStack itemStack, CallbackInfoReturnable<Integer> cir) {
 		FurnaceFuelBurnTimeEvent event = new FurnaceFuelBurnTimeEvent(itemStack);
 		EventBus.post(event);
 		if (event.getBurnTime() >= 0) {

@@ -1,8 +1,8 @@
-# Butchery - Fabric 26.2 port
+# Butchery - Fabric 26.3 port
 
 An **unofficial Fabric port** of [Butchery](https://modrinth.com/mod/butchery) by
 **Jmods** ([source](https://github.com/MC-jmods/Butchery)), built for
-**Minecraft 26.2**.
+**Minecraft 26.3**.
 
 > This port is not affiliated with, endorsed by, or supported by Jmods.
 > The original mod, its code and its assets are **All Rights Reserved by Jmods**.
@@ -22,9 +22,9 @@ The full feature list and the supported mobs are described on the
 
 ## Requirements
 
-- Minecraft **26.2** (Java Edition)
+- Minecraft **26.3** (Java Edition)
 - **Fabric Loader** 0.20.1 or newer
-- **Fabric API** (0.161.0+26.2 was used for this port)
+- **Fabric API** (0.169.0+26.3 was used for this port)
 - **Java 25** (the game and the build both need it)
 - JEI is optional and only used at compile time for the recipe integration
 
@@ -36,7 +36,7 @@ cd butchery-refabricated
 ./gradlew build
 ```
 
-The jar is written to `build/libs/butchery-26.2-1.0.0.jar`.
+The jar is written to `build/libs/butchery-26.3-1.0.0.jar`.
 
 A JDK 25 toolchain is required (`java.toolchain.languageVersion = 25` in
 `build.gradle`). If `org.gradle.java.installations` is not configured, point
@@ -53,7 +53,7 @@ Development runs:
 
 - `src/main/java` - ported Java sources
 - `src/main/resources` - data packs, assets, `fabric.mod.json`, mixins
-- `PORTING_NOTES.md` - what the port changed and its known limits
+- `PORT_REPORT.md` - what the 26.3 port changed and its known limits
 
 ## License
 

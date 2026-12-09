@@ -64,7 +64,7 @@ public class PufferfishcutuphangingProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					int _value = 1;
 					BlockPos _pos = BlockPos.containing(x, y, z);
@@ -151,7 +151,7 @@ public class PufferfishcutuphangingProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				world.levelEvent(2001, BlockPos.containing(x, y, z), Block.getId(ButcheryModBlocks.PUFFERFISH.get().defaultBlockState()));
 				world.setBlock(BlockPos.containing(x, y, z), Blocks.AIR.defaultBlockState(), 3);
 				if (world instanceof Level _level) {

@@ -177,11 +177,11 @@ public class PlaceendermancarcassProcedure {
 						}
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.ENDERMAN_CARCASS.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}
@@ -303,7 +303,7 @@ public class PlaceendermancarcassProcedure {
 					world.setBlock(BlockPos.containing(x, y - 1, z),
 							(blockStateWithDirection(ButcheryModBlocks.HANGING_DRAINED_ENDERMAN_CARCASS.get().defaultBlockState(), (getDirectionFromBlockState((world.getBlockState(BlockPos.containing(x, y, z))))))), 3);
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == ButcheryModBlocks.HOOK.get()) {
 						if (world instanceof Level _level) {
 							if (!_level.isClientSide()) {
@@ -326,7 +326,7 @@ public class PlaceendermancarcassProcedure {
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_ENDERMAN_CARCASS.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}
@@ -347,7 +347,7 @@ public class PlaceendermancarcassProcedure {
 				}
 				world.destroyBlock(BlockPos.containing(x, y, z), false);
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 			}
 		}
 	}

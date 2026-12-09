@@ -22,23 +22,23 @@ public class BloodgrateupdatetickProcedure {
 	public static void execute(LevelAccessor world, double x, double y, double z) {
 		if (getBlockNBTLogic(world, BlockPos.containing(x, y, z), "isButchery") == true && getFluidTankLevel(world, BlockPos.containing(x, y, z), 1, null) >= 1) {
 			if (world instanceof ServerLevel _level)
-				_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+				_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, _level.getServer(), null).withSuppressedOutput(),
 						"/data merge block ~ ~ ~ {fluidTank:{FluidName: \"butchery:blood\"}}");
 		} else if (getBlockNBTLogic(world, BlockPos.containing(x, y, z), "isInfectedButchery") == true && getFluidTankLevel(world, BlockPos.containing(x, y, z), 1, null) >= 1) {
 			if (world instanceof ServerLevel _level)
-				_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+				_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, _level.getServer(), null).withSuppressedOutput(),
 						"/data merge block ~ ~ ~ {fluidTank:{FluidName: \"butchery:infected_blood\"}}");
 		} else if (getBlockNBTLogic(world, BlockPos.containing(x, y, z), "isBloodMagic") == true && getFluidTankLevel(world, BlockPos.containing(x, y, z), 1, null) >= 1) {
 			if (world instanceof ServerLevel _level)
-				_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+				_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, _level.getServer(), null).withSuppressedOutput(),
 						"/data merge block ~ ~ ~ {fluidTank:{FluidName: \"bloodmagic:life_essence_fluid\"}}");
 		} else if (getBlockNBTLogic(world, BlockPos.containing(x, y, z), "isHexeri") == true && getFluidTankLevel(world, BlockPos.containing(x, y, z), 1, null) >= 1) {
 			if (world instanceof ServerLevel _level)
-				_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+				_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, _level.getServer(), null).withSuppressedOutput(),
 						"/data merge block ~ ~ ~ {fluidTank:{FluidName: \"hexerei:blood_fluid\"}}");
 		} else if (getBlockNBTLogic(world, BlockPos.containing(x, y, z), "isVampirism") == true && getFluidTankLevel(world, BlockPos.containing(x, y, z), 1, null) >= 1) {
 			if (world instanceof ServerLevel _level)
-				_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+				_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, _level.getServer(), null).withSuppressedOutput(),
 						"/data merge block ~ ~ ~ {fluidTank:{FluidName: \"vampirism:impure_blood\"}}");
 		}
 	}

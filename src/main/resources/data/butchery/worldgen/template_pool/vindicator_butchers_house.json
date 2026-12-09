@@ -12,11 +12,7 @@
           "processors": [
             {
               "processor_type": "minecraft:block_ignore",
-              "blocks": [
-                {
-                  "Name": "minecraft:structure_block"
-                }
-              ]
+              "blocks": [ "minecraft:structure_block" ]
             }
           ]
         }

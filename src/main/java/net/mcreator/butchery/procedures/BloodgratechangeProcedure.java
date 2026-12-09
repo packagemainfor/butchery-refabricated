@@ -109,7 +109,7 @@ public class BloodgratechangeProcedure {
 									world.setBlock(_pos, _bs.setValue(_integerProp, _value), 3);
 							}
 							if (entity instanceof LivingEntity _entity)
-								_entity.swing(InteractionHand.MAIN_HAND, true);
+								_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 							if (world instanceof Level _level) {
 								if (!_level.isClientSide()) {
 									_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.anvil.land")), SoundSource.NEUTRAL, 1, 1);
@@ -120,7 +120,7 @@ public class BloodgratechangeProcedure {
 							if (entity instanceof Player _player && !_player.level().isClientSide())
 								_player.sendSystemMessage(Component.literal("Set to Blood Magic"));
 							if (world instanceof ServerLevel _level)
-								_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+								_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, _level.getServer(), null).withSuppressedOutput(),
 										"/data merge block ~ ~ ~ {fluidTank:{FluidName: \"bloodmagic:life_essence_fluid\"}}");
 						} else if ((blockstate.getBlock().getStateDefinition().getProperty("blockstate") instanceof IntegerProperty _getip21 ? blockstate.getValue(_getip21) : -1) == 1) {
 							if (!world.isClientSide()) {
@@ -177,7 +177,7 @@ public class BloodgratechangeProcedure {
 									world.setBlock(_pos, _bs.setValue(_integerProp, _value), 3);
 							}
 							if (entity instanceof LivingEntity _entity)
-								_entity.swing(InteractionHand.MAIN_HAND, true);
+								_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 							if (world instanceof Level _level) {
 								if (!_level.isClientSide()) {
 									_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.anvil.land")), SoundSource.NEUTRAL, 1, 1);
@@ -188,7 +188,7 @@ public class BloodgratechangeProcedure {
 							if (entity instanceof Player _player && !_player.level().isClientSide())
 								_player.sendSystemMessage(Component.literal("Set to Hexerei"));
 							if (world instanceof ServerLevel _level)
-								_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+								_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, _level.getServer(), null).withSuppressedOutput(),
 										"/data merge block ~ ~ ~ {fluidTank:{FluidName: \"hexerei:blood_fluid\"}}");
 						} else if ((blockstate.getBlock().getStateDefinition().getProperty("blockstate") instanceof IntegerProperty _getip35 ? blockstate.getValue(_getip35) : -1) == 2) {
 							if (!world.isClientSide()) {
@@ -245,7 +245,7 @@ public class BloodgratechangeProcedure {
 									world.setBlock(_pos, _bs.setValue(_integerProp, _value), 3);
 							}
 							if (entity instanceof LivingEntity _entity)
-								_entity.swing(InteractionHand.MAIN_HAND, true);
+								_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 							if (world instanceof Level _level) {
 								if (!_level.isClientSide()) {
 									_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.anvil.land")), SoundSource.NEUTRAL, 1, 1);
@@ -256,7 +256,7 @@ public class BloodgratechangeProcedure {
 							if (entity instanceof Player _player && !_player.level().isClientSide())
 								_player.sendSystemMessage(Component.literal("Set to Vampirism"));
 							if (world instanceof ServerLevel _level)
-								_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+								_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, _level.getServer(), null).withSuppressedOutput(),
 										"/data merge block ~ ~ ~ {fluidTank:{FluidName: \"vampirism:impure_blood\"}}");
 						} else if ((blockstate.getBlock().getStateDefinition().getProperty("blockstate") instanceof IntegerProperty _getip49 ? blockstate.getValue(_getip49) : -1) == 3) {
 							if (!world.isClientSide()) {
@@ -313,7 +313,7 @@ public class BloodgratechangeProcedure {
 									world.setBlock(_pos, _bs.setValue(_integerProp, _value), 3);
 							}
 							if (entity instanceof LivingEntity _entity)
-								_entity.swing(InteractionHand.MAIN_HAND, true);
+								_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 							if (world instanceof Level _level) {
 								if (!_level.isClientSide()) {
 									_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.anvil.land")), SoundSource.NEUTRAL, 1, 1);
@@ -324,7 +324,7 @@ public class BloodgratechangeProcedure {
 							if (entity instanceof Player _player && !_player.level().isClientSide())
 								_player.sendSystemMessage(Component.literal("Set to Butchery"));
 							if (world instanceof ServerLevel _level)
-								_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+								_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, _level.getServer(), null).withSuppressedOutput(),
 										"/data merge block ~ ~ ~ {fluidTank:{FluidName: \"butchery:blood\"}}");
 						}
 					}

@@ -2,9 +2,7 @@
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_the_recipe": {
-      "conditions": {
-        "recipe": "butchery:ocelotmeatrecipe_2"
-      },
+      "conditions": { "recipes": [ "butchery:ocelotmeatrecipe_2" ] },
       "trigger": "minecraft:recipe_unlocked"
     },
     "has_ingredient_0": {

@@ -241,73 +241,73 @@ public class PlacecatcarcassProcedure {
 						}
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.ALL_BLACK_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.ALL_BLACK_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.ALL_BLACK_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.BLACK_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.BLACK_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.BLACK_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.BRITISH_SHORTHAIR_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.BRITISH_SHORTHAIR_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.BRITISH_SHORTHAIR_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.CALICO_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.CALICO_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.CALICO_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.JELLIE_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.JELLIE_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.JELLIE_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.PERSIAN_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.PERSIAN_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.PERSIAN_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.RAGDOLL_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.RAGDOLL_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.RAGDOLL_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.RED_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.RED_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.RED_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.SIAMESE_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.SIAMESE_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.SIAMESE_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.TABBY_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.TABBY_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.TABBY_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.WHITE_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.WHITE_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.WHITE_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						}
 					}
@@ -500,7 +500,7 @@ public class PlacecatcarcassProcedure {
 							world.setBlock(_pos, _bs.setValue(_integerProp, _value), 3);
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == ButcheryModBlocks.HOOK.get()) {
 						if (world instanceof Level _level) {
 							if (!_level.isClientSide()) {
@@ -525,67 +525,67 @@ public class PlacecatcarcassProcedure {
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_ALL_BLACK_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_ALL_BLACK_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_BLACK_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_BLACK_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_BLACK_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_BRITISH_SHORTHAIR_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_BRITISH_SHORTHAIR_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_BRITISH_SHORTHAIR_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_CALICO_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_CALICO_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_CALICO_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_JELLIE_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_JELLIE_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_JELLIE_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_PERSIAN_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_PERSIAN_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_PERSIAN_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_RAGDOLL_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_RAGDOLL_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_RAGDOLL_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_RED_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_RED_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_RED_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_SIAMESE_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_SIAMESE_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_SIAMESE_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_TABBY_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_TABBY_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_TABBY_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_WHITE_CAT_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_WHITE_CAT_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_WHITE_CAT_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						}
 					}
@@ -647,7 +647,7 @@ public class PlacecatcarcassProcedure {
 				}
 				world.destroyBlock(BlockPos.containing(x, y, z), false);
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 			}
 		}
 	}

@@ -60,7 +60,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.ENDER_DRAGON_CARCASS_HEADLESS.get().defaultBlockState();
@@ -101,7 +101,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.ENDERDRAGONCUT_1.get().defaultBlockState();
@@ -192,7 +192,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.ENDERDRAGONCUT_2.get().defaultBlockState();
@@ -283,7 +283,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.ENDERDRAGONCUT_3.get().defaultBlockState();
@@ -374,7 +374,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.ENDERDRAGONCUT_4.get().defaultBlockState();
@@ -465,7 +465,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.ENDERDRAGONCUT_5.get().defaultBlockState();
@@ -556,7 +556,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.ENDERDRAGONCUT_6.get().defaultBlockState();
@@ -647,7 +647,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.ENDERDRAGONCUT_7.get().defaultBlockState();
@@ -731,7 +731,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.ENDERDRAGONCUT_8.get().defaultBlockState();
@@ -822,7 +822,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.ENDERDRAGONCUT_9.get().defaultBlockState();
@@ -913,7 +913,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.ENDERDRAGONCUT_10.get().defaultBlockState();
@@ -1004,7 +1004,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.ENDERDRAGONCUT_11.get().defaultBlockState();
@@ -1095,7 +1095,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.ENDERDRAGONCUT_12.get().defaultBlockState();
@@ -1186,7 +1186,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.ENDERDRAGONCUT_13.get().defaultBlockState();
@@ -1277,7 +1277,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.ENDERDRAGONCUT_14.get().defaultBlockState();
@@ -1368,7 +1368,7 @@ public class EnderdragoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				world.setBlock(BlockPos.containing(x, y, z), Blocks.AIR.defaultBlockState(), 3);
 				world.levelEvent(2001, BlockPos.containing(x, y, z), Block.getId(Blocks.DRAGON_EGG.defaultBlockState()));
 				if (world instanceof Level _level) {

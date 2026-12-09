@@ -6,13 +6,13 @@
     "AbstractFurnaceBlockEntityMixin",
     "EntityMixin",
     "ItemEntityMixin",
-    "ItemModelsMixin",
     "PlayerAdvancementsMixin",
-    "PotionBrewingMixin",
-    "RangeSelectItemModelPropertiesMixin",
     "ServerPlayerMixin"
   ],
-  "client": [],
+  "client": [
+    "ItemModelsMixin",
+    "RangeSelectItemModelPropertiesMixin"
+  ],
   "server": [],
   "injectors": {
     "defaultRequire": 1

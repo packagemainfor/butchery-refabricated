@@ -66,7 +66,7 @@ public class FrogcarcasscutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					int _value = 3;
 					BlockPos _pos = BlockPos.containing(x, y, z);
@@ -269,7 +269,7 @@ public class FrogcarcasscutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					int _value = 4;
 					BlockPos _pos = BlockPos.containing(x, y, z);
@@ -472,7 +472,7 @@ public class FrogcarcasscutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					int _value = 5;
 					BlockPos _pos = BlockPos.containing(x, y, z);
@@ -506,7 +506,7 @@ public class FrogcarcasscutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					int _value = 6;
 					BlockPos _pos = BlockPos.containing(x, y, z);
@@ -595,7 +595,7 @@ public class FrogcarcasscutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
 					BlockState _bs = ButcheryModBlocks.METAL_TRAY.get().defaultBlockState();

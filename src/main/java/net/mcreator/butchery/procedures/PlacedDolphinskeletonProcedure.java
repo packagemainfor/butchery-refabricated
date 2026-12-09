@@ -172,7 +172,7 @@ public class PlacedDolphinskeletonProcedure {
 							}
 						}.with(ButcheryModBlocks.DOLPHIN_SKELETON.get().defaultBlockState(), "blockstate", 1)), (getDirectionFromBlockState((world.getBlockState(BlockPos.containing(x, y, z))))))), 3);
 						if (entity instanceof LivingEntity _entity)
-							_entity.swing(InteractionHand.MAIN_HAND, true);
+							_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 						if (world instanceof Level _level) {
 							if (!_level.isClientSide()) {
 								_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.chain.place")), SoundSource.NEUTRAL, 1, 1);
@@ -185,7 +185,7 @@ public class PlacedDolphinskeletonProcedure {
 									|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DOLPHIN_SKELETON.get().asItem()) {
 								if (entity instanceof Player _player) {
 									ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DOLPHIN_SKELETON.get());
-									_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+									_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 								}
 							}
 						}
@@ -203,7 +203,7 @@ public class PlacedDolphinskeletonProcedure {
 				}
 				world.destroyBlock(BlockPos.containing(x, y, z), false);
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 			}
 		}
 	}

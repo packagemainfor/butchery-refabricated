@@ -39,7 +39,7 @@ public class DrainedsniffercarcassplacedProcedure {
 						}
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					world.setBlock(new BlockPos(
 							entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getX(),
 							entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getY(),
@@ -47,7 +47,7 @@ public class DrainedsniffercarcassplacedProcedure {
 							(blockStateWithDirection(ButcheryModBlocks.DRAINED_SNIFFER_CARCASS_BLOCK.get().defaultBlockState(), Direction.NORTH)), 3);
 					if (entity instanceof Player _player) {
 						ItemStack _stktoremove = new ItemStack(ButcheryModItems.DRAINED_SNIFFER_CARCASS.get());
-						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 					}
 				}
 			} else if ((entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity))
@@ -61,7 +61,7 @@ public class DrainedsniffercarcassplacedProcedure {
 						}
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					world.setBlock(new BlockPos(
 							entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getX(),
 							entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getY(),
@@ -69,7 +69,7 @@ public class DrainedsniffercarcassplacedProcedure {
 							(blockStateWithDirection(ButcheryModBlocks.DRAINED_SNIFFER_CARCASS_BLOCK.get().defaultBlockState(), Direction.SOUTH)), 3);
 					if (entity instanceof Player _player) {
 						ItemStack _stktoremove = new ItemStack(ButcheryModItems.DRAINED_SNIFFER_CARCASS.get());
-						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 					}
 				}
 			} else if ((entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity))
@@ -83,7 +83,7 @@ public class DrainedsniffercarcassplacedProcedure {
 						}
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					world.setBlock(
 							new BlockPos(
 									entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getX()
@@ -93,7 +93,7 @@ public class DrainedsniffercarcassplacedProcedure {
 							(blockStateWithDirection(ButcheryModBlocks.DRAINED_SNIFFER_CARCASS_BLOCK.get().defaultBlockState(), Direction.WEST)), 3);
 					if (entity instanceof Player _player) {
 						ItemStack _stktoremove = new ItemStack(ButcheryModItems.DRAINED_SNIFFER_CARCASS.get());
-						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 					}
 				}
 			} else if ((entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity))
@@ -107,7 +107,7 @@ public class DrainedsniffercarcassplacedProcedure {
 						}
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					world.setBlock(
 							new BlockPos(
 									entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getX()
@@ -117,12 +117,12 @@ public class DrainedsniffercarcassplacedProcedure {
 							(blockStateWithDirection(ButcheryModBlocks.DRAINED_SNIFFER_CARCASS_BLOCK.get().defaultBlockState(), Direction.EAST)), 3);
 					if (entity instanceof Player _player) {
 						ItemStack _stktoremove = new ItemStack(ButcheryModItems.DRAINED_SNIFFER_CARCASS.get());
-						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 					}
 				}
 			} else if ((entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getDirection()) == Direction.UP) {
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				if ((entity.getDirection()) == Direction.NORTH) {
 					if ((world.getBlockState(BlockPos.containing(x, y + 1, z))).getBlock() == Blocks.AIR) {
 						if (world instanceof Level _level) {
@@ -139,7 +139,7 @@ public class DrainedsniffercarcassplacedProcedure {
 								(blockStateWithDirection(ButcheryModBlocks.DRAINED_SNIFFER_CARCASS_BLOCK.get().defaultBlockState(), Direction.SOUTH)), 3);
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.DRAINED_SNIFFER_CARCASS.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				} else if ((entity.getDirection()) == Direction.SOUTH) {
@@ -158,7 +158,7 @@ public class DrainedsniffercarcassplacedProcedure {
 								(blockStateWithDirection(ButcheryModBlocks.DRAINED_SNIFFER_CARCASS_BLOCK.get().defaultBlockState(), Direction.NORTH)), 3);
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.DRAINED_SNIFFER_CARCASS.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				} else if ((entity.getDirection()) == Direction.WEST) {
@@ -177,7 +177,7 @@ public class DrainedsniffercarcassplacedProcedure {
 								(blockStateWithDirection(ButcheryModBlocks.DRAINED_SNIFFER_CARCASS_BLOCK.get().defaultBlockState(), Direction.EAST)), 3);
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.DRAINED_SNIFFER_CARCASS.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				} else if ((entity.getDirection()) == Direction.EAST) {
@@ -196,14 +196,14 @@ public class DrainedsniffercarcassplacedProcedure {
 								(blockStateWithDirection(ButcheryModBlocks.DRAINED_SNIFFER_CARCASS_BLOCK.get().defaultBlockState(), Direction.WEST)), 3);
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.DRAINED_SNIFFER_CARCASS.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}
 			} else if ((entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity))
 					.getDirection()) == Direction.DOWN) {
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				if ((entity.getDirection()) == Direction.NORTH) {
 					if ((world.getBlockState(BlockPos.containing(x, y - 1, z))).getBlock() == Blocks.AIR) {
 						if (world instanceof Level _level) {
@@ -220,7 +220,7 @@ public class DrainedsniffercarcassplacedProcedure {
 								(blockStateWithDirection(ButcheryModBlocks.DRAINED_SNIFFER_CARCASS_BLOCK.get().defaultBlockState(), Direction.SOUTH)), 3);
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.DRAINED_SNIFFER_CARCASS.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				} else if ((entity.getDirection()) == Direction.SOUTH) {
@@ -239,7 +239,7 @@ public class DrainedsniffercarcassplacedProcedure {
 								(blockStateWithDirection(ButcheryModBlocks.DRAINED_SNIFFER_CARCASS_BLOCK.get().defaultBlockState(), Direction.NORTH)), 3);
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.DRAINED_SNIFFER_CARCASS.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				} else if ((entity.getDirection()) == Direction.WEST) {
@@ -258,7 +258,7 @@ public class DrainedsniffercarcassplacedProcedure {
 								(blockStateWithDirection(ButcheryModBlocks.DRAINED_SNIFFER_CARCASS_BLOCK.get().defaultBlockState(), Direction.EAST)), 3);
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.DRAINED_SNIFFER_CARCASS.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				} else if ((entity.getDirection()) == Direction.EAST) {
@@ -277,7 +277,7 @@ public class DrainedsniffercarcassplacedProcedure {
 								(blockStateWithDirection(ButcheryModBlocks.DRAINED_SNIFFER_CARCASS_BLOCK.get().defaultBlockState(), Direction.WEST)), 3);
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.DRAINED_SNIFFER_CARCASS.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}
@@ -305,7 +305,7 @@ public class DrainedsniffercarcassplacedProcedure {
 				}
 				if (entity instanceof Player _player) {
 					ItemStack _stktoremove = new ItemStack(ButcheryModItems.DRAINED_SNIFFER_CARCASS.get());
-					_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+					_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 				}
 			}
 		} else if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == ButcheryModBlocks.ROPE.get()) {

@@ -2,9 +2,7 @@
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_the_recipe": {
-      "conditions": {
-        "recipe": "butchery:netheritehammerrecipe"
-      },
+      "conditions": { "recipes": [ "butchery:netheritehammerrecipe" ] },
       "trigger": "minecraft:recipe_unlocked"
     },
     "has_ingredient_0": {

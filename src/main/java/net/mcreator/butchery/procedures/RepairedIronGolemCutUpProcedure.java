@@ -79,7 +79,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof Level _level) {
 						if (!_level.isClientSide()) {
 							_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("butchery:hacksaw")), SoundSource.NEUTRAL, (float) 0.3, 1);
@@ -121,7 +121,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof Level _level) {
 						if (!_level.isClientSide()) {
 							_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("butchery:hacksaw")), SoundSource.NEUTRAL, (float) 0.3, 1);
@@ -163,7 +163,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof ServerLevel _level)
 						_level.sendParticles((SimpleParticleType) (ButcheryModParticleTypes.SPARKS.get()), (x + 0.5), (y + 1), (z + 0.5), 40, 0.3, 0.3, 0.3, 0.8);
 					if (world instanceof ServerLevel _level)
@@ -232,7 +232,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof Level _level) {
 						if (!_level.isClientSide()) {
 							_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("butchery:hacksaw")), SoundSource.NEUTRAL, (float) 0.3, 1);
@@ -274,7 +274,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof Level _level) {
 						if (!_level.isClientSide()) {
 							_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("butchery:hacksaw")), SoundSource.NEUTRAL, (float) 0.3, 1);
@@ -316,7 +316,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof Level _level) {
 						if (!_level.isClientSide()) {
 							_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("butchery:hacksaw")), SoundSource.NEUTRAL, (float) 0.3, 1);
@@ -385,7 +385,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof Level _level) {
 						if (!_level.isClientSide()) {
 							_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("butchery:hacksaw")), SoundSource.NEUTRAL, (float) 0.3, 1);
@@ -427,7 +427,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof Level _level) {
 						if (!_level.isClientSide()) {
 							_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("butchery:hacksaw")), SoundSource.NEUTRAL, (float) 0.3, 1);
@@ -469,7 +469,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof ServerLevel _level)
 						_level.sendParticles((SimpleParticleType) (ButcheryModParticleTypes.SPARKS.get()), (x + 0.5), (y + 1), (z + 0.5), 40, 0.3, 0.3, 0.3, 0.8);
 					if (world instanceof ServerLevel _level)
@@ -538,7 +538,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof ServerLevel _level)
 						_level.sendParticles((SimpleParticleType) (ButcheryModParticleTypes.SPARKS.get()), (x + 0.5), (y + 1), (z + 0.5), 40, 0.3, 0.3, 0.3, 0.8);
 					if (world instanceof ServerLevel _level)
@@ -598,7 +598,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof Level _level) {
 						if (!_level.isClientSide()) {
 							_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("butchery:hacksaw")), SoundSource.NEUTRAL, (float) 0.3, 1);
@@ -640,7 +640,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof Level _level) {
 						if (!_level.isClientSide()) {
 							_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("butchery:hacksaw")), SoundSource.NEUTRAL, (float) 0.3, 1);
@@ -682,7 +682,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof ServerLevel _level)
 						_level.sendParticles((SimpleParticleType) (ButcheryModParticleTypes.SPARKS.get()), (x + 0.5), (y + 1), (z + 0.5), 40, 0.3, 0.3, 0.3, 0.8);
 					if (world instanceof ServerLevel _level)
@@ -783,7 +783,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof Level _level) {
 						if (!_level.isClientSide()) {
 							_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("butchery:hacksaw")), SoundSource.NEUTRAL, (float) 0.3, 1);
@@ -825,7 +825,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof Level _level) {
 						if (!_level.isClientSide()) {
 							_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("butchery:hacksaw")), SoundSource.NEUTRAL, (float) 0.3, 1);
@@ -867,7 +867,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof ServerLevel _level)
 						_level.sendParticles((SimpleParticleType) (ButcheryModParticleTypes.SPARKS.get()), (x + 0.5), (y + 1), (z + 0.5), 40, 0.3, 0.3, 0.3, 0.8);
 					if (world instanceof ServerLevel _level)
@@ -968,7 +968,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof Level _level) {
 						if (!_level.isClientSide()) {
 							_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("butchery:hacksaw")), SoundSource.NEUTRAL, (float) 0.3, 1);
@@ -1010,7 +1010,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof Level _level) {
 						if (!_level.isClientSide()) {
 							_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("butchery:hacksaw")), SoundSource.NEUTRAL, (float) 0.3, 1);
@@ -1052,7 +1052,7 @@ public class RepairedIronGolemCutUpProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof ServerLevel _level)
 						_level.sendParticles((SimpleParticleType) (ButcheryModParticleTypes.SPARKS.get()), (x + 0.5), (y + 1), (z + 0.5), 40, 0.3, 0.3, 0.3, 0.8);
 					if (world instanceof ServerLevel _level)

@@ -84,7 +84,7 @@ public class PhantomcarcassBlock extends Block implements EntityBlock {
 		return state.rotate(mirrorIn.getRotation(state.getValue(FACING)));
 	}
 	@Override
-	public void playerDestroy(Level world, Player entity, BlockPos pos, BlockState blockstate, BlockEntity blockEntity, ItemStack itemstack) {
+	public void playerDestroy(net.minecraft.server.level.ServerLevel world, net.minecraft.server.level.ServerPlayer entity, BlockPos pos, BlockState blockstate, BlockEntity blockEntity, ItemStack itemstack) {
 		super.playerDestroy(world, entity, pos, blockstate, blockEntity, itemstack);
 		PhantomcarcassbrokenProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ(), blockstate, entity);
 		}

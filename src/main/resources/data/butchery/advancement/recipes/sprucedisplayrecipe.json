@@ -2,9 +2,7 @@
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_the_recipe": {
-      "conditions": {
-        "recipe": "butchery:sprucedisplayrecipe"
-      },
+      "conditions": { "recipes": [ "butchery:sprucedisplayrecipe" ] },
       "trigger": "minecraft:recipe_unlocked"
     },
     "has_ingredient_0": {

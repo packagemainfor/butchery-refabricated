@@ -2,9 +2,7 @@
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_the_recipe": {
-      "conditions": {
-        "recipe": "butchery:wishbone_recipe"
-      },
+      "conditions": { "recipes": [ "butchery:wishbone_recipe" ] },
       "trigger": "minecraft:recipe_unlocked"
     },
     "has_ingredient_0": {

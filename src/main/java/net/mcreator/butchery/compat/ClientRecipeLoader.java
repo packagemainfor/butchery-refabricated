@@ -70,9 +70,9 @@ public class ClientRecipeLoader extends SimpleReloadListener<List<ClientRecipeLo
 			List<RecipeHolder<?>> holders = new ArrayList<>();
 			boolean failed = false;
 			for (RawRecipe entry : raw) {
-				DataResult<Recipe<?>> data = Recipe.CODEC.parse(ops, entry.json());
+				DataResult<net.minecraft.core.Holder<Recipe<?>>> data = Recipe.CODEC.parse(ops, entry.json());
 				if (data.result().isPresent()) {
-					holders.add(new RecipeHolder<>(ResourceKey.create(Registries.RECIPE, entry.id()), data.result().get()));
+					holders.add(new RecipeHolder<>(ResourceKey.create(Registries.RECIPE, entry.id()), data.result().get().value()));
 				} else {
 					failed = true;
 					if (!errorLogged) {
@@ -81,7 +81,7 @@ public class ClientRecipeLoader extends SimpleReloadListener<List<ClientRecipeLo
 					}
 				}
 			}
-			RecipeMap map = RecipeMap.create(holders);
+			RecipeMap map = RecipeMap.create(RegistryAccess.fromRegistryOfRegistries(BuiltInRegistries.REGISTRY).lookupOrThrow(Registries.RECIPE));
 			if (!failed)
 				parsed = map;
 			return map;

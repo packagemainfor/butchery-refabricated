@@ -23,11 +23,6 @@ import net.mcreator.butchery.block.entity.BloodpuddleBlockEntity;
 import com.mojang.serialization.MapCodec;
 public class BloodpuddleBlock extends FallingBlock implements EntityBlock {
 	public static final EnumProperty<Direction> FACING = HorizontalDirectionalBlock.FACING;
-	public static final MapCodec<BloodpuddleBlock> CODEC = simpleCodec(BloodpuddleBlock::new);
-	@Override
-	public MapCodec<BloodpuddleBlock> codec() {
-		return CODEC;
-	}
 	@Override
 	public int getDustColor(BlockState blockstate, BlockGetter world, BlockPos pos) {
 		return blockstate.getMapColor(world, pos).col;

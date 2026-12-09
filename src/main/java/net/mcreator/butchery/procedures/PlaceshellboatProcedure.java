@@ -52,10 +52,10 @@ public class PlaceshellboatProcedure {
 							entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(5)), ClipContext.Block.OUTLINE, ClipContext.Fluid.SOURCE_ONLY, entity)).getBlockPos().getZ()))
 					.createLegacyBlock()).getBlock() == Blocks.WATER) {
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				if (entity instanceof Player _player) {
 					ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.EMPTY_TURTLE_SHELL.get());
-					_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+					_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 				}
 				if (world instanceof ServerLevel _level) {
 					Entity entityToSpawn = ButcheryModEntities.TURTLESHELLBOAT.get().spawn(_level, new BlockPos(
@@ -97,10 +97,10 @@ public class PlaceshellboatProcedure {
 		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.EMPTY_TURTLE_SHELL.get().asItem()) {
 			if ((world.getBlockState(BlockPos.containing(x, y + 1, z))).getBlock() == Blocks.WATER) {
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				if (entity instanceof Player _player) {
 					ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.EMPTY_TURTLE_SHELL.get());
-					_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+					_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 				}
 				if (world instanceof ServerLevel _level) {
 					Entity entityToSpawn = ButcheryModEntities.TURTLESHELLBOAT.get().spawn(_level, BlockPos.containing(x, y, z), EntitySpawnReason.MOB_SUMMONED);

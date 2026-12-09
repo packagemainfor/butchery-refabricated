@@ -2,9 +2,7 @@
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_the_recipe": {
-      "conditions": {
-        "recipe": "butchery:animalfatcandlerecipe"
-      },
+      "conditions": { "recipes": [ "butchery:animalfatcandlerecipe" ] },
       "trigger": "minecraft:recipe_unlocked"
     },
     "has_ingredient_0": {

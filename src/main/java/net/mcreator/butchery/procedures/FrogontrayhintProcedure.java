@@ -93,7 +93,7 @@ public class FrogontrayhintProcedure {
 				if (entity instanceof Player _player && !_player.level().isClientSide())
 					_player.sendSystemMessage(Component.literal("This carcass needs to be placed on a metal tray"));
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 			}
 		}
 	}

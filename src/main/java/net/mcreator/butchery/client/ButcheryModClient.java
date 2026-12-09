@@ -17,7 +17,7 @@ import net.mcreator.butchery.ButcheryMod;
 import net.mcreator.butchery.compat.ClientRecipeLoader;
 import net.mcreator.butchery.compat.EventBus;
 import net.mcreator.butchery.compat.FabricClientEventBridge;
-import net.mcreator.butchery.compat.NetworkBridge;
+import net.mcreator.butchery.compat.NetworkBridgeClient;
 
 public class ButcheryModClient implements ClientModInitializer {
 	@Override
@@ -37,7 +37,7 @@ public class ButcheryModClient implements ClientModInitializer {
 		EventBus.post(new RegisterRangeSelectItemModelPropertyEvent());
 		net.mcreator.butchery.compat.ClientExtensions.applyBlockColors();
 
-		NetworkBridge.registerClient();
+		NetworkBridgeClient.registerClient();
 		ClientTickEvents.END_CLIENT_TICK.register(client -> ButcheryMod.tick());
 		FabricClientEventBridge.register();
 	}

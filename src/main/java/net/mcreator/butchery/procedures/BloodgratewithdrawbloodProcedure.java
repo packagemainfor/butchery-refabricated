@@ -82,7 +82,7 @@ public class BloodgratewithdrawbloodProcedure {
 							}
 						}
 						if (entity instanceof LivingEntity _entity)
-							_entity.swing(InteractionHand.MAIN_HAND, true);
+							_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 						if (world instanceof LevelAccessor _ext) {
 							IFluidHandler _fluidHandler = ButcheryCompat.getFluidHandler(_ext, BlockPos.containing(x, y, z), null);
 							if (_fluidHandler != null)
@@ -125,7 +125,7 @@ public class BloodgratewithdrawbloodProcedure {
 							}
 						}
 						if (entity instanceof LivingEntity _entity)
-							_entity.swing(InteractionHand.MAIN_HAND, true);
+							_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 						if (world instanceof LevelAccessor _ext) {
 							IFluidHandler _fluidHandler = ButcheryCompat.getFluidHandler(_ext, BlockPos.containing(x, y, z), null);
 							if (_fluidHandler != null)
@@ -167,7 +167,7 @@ public class BloodgratewithdrawbloodProcedure {
 								}
 							}
 							if (entity instanceof LivingEntity _entity)
-								_entity.swing(InteractionHand.MAIN_HAND, true);
+								_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 							if (world instanceof LevelAccessor _ext) {
 								IFluidHandler _fluidHandler = ButcheryCompat.getFluidHandler(_ext, BlockPos.containing(x, y, z), null);
 								if (_fluidHandler != null)
@@ -177,7 +177,7 @@ public class BloodgratewithdrawbloodProcedure {
 								Entity _ent = entity;
 								if (!_ent.level().isClientSide() && _ent.level().getServer() != null) {
 									_ent.level().getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(), _ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null,
-											PermissionSet.ALL_PERMISSIONS, _ent.getName().getString(), _ent.getDisplayName(), _ent.level().getServer(), _ent), "/give @p hexerei:blood_bottle{Damage:9}");
+											PermissionSet.ALL_PERMISSIONS, _ent.level().getServer(), _ent), "/give @p hexerei:blood_bottle{Damage:9}");
 								}
 							}
 							if (world instanceof Level _level) {
@@ -205,7 +205,7 @@ public class BloodgratewithdrawbloodProcedure {
 								}
 							}
 							if (entity instanceof LivingEntity _entity)
-								_entity.swing(InteractionHand.MAIN_HAND, true);
+								_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 							if (world instanceof LevelAccessor _ext) {
 								IFluidHandler _fluidHandler = ButcheryCompat.getFluidHandler(_ext, BlockPos.containing(x, y, z), null);
 								if (_fluidHandler != null)
@@ -215,14 +215,14 @@ public class BloodgratewithdrawbloodProcedure {
 								Entity _ent = entity;
 								if (!_ent.level().isClientSide() && _ent.level().getServer() != null) {
 									_ent.level().getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(), _ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null,
-											PermissionSet.ALL_PERMISSIONS, _ent.getName().getString(), _ent.getDisplayName(), _ent.level().getServer(), _ent), "/give @p vampirism:blood_bottle{Damage:9}");
+											PermissionSet.ALL_PERMISSIONS, _ent.level().getServer(), _ent), "/give @p vampirism:blood_bottle{Damage:9}");
 								}
 							}
 							{
 								Entity _ent = entity;
 								if (!_ent.level().isClientSide() && _ent.level().getServer() != null) {
 									_ent.level().getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(), _ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null,
-											PermissionSet.ALL_PERMISSIONS, _ent.getName().getString(), _ent.getDisplayName(), _ent.level().getServer(), _ent), "/give @p vampirism:blood_bottle[vampirism:bottle_blood={blood:9}]");
+											PermissionSet.ALL_PERMISSIONS, _ent.level().getServer(), _ent), "/give @p vampirism:blood_bottle[vampirism:bottle_blood={blood:9}]");
 								}
 							}
 							if (world instanceof Level _level) {
@@ -270,7 +270,7 @@ public class BloodgratewithdrawbloodProcedure {
 								_fluidHandler.drain(1000, IFluidHandler.FluidAction.EXECUTE);
 						}
 						if (entity instanceof LivingEntity _entity)
-							_entity.swing(InteractionHand.MAIN_HAND, true);
+							_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 						if (entity instanceof Player _player) {
 							ItemStack _setstack = new ItemStack(ButcheryModItems.BLOOD_BUCKET.get()).copy();
 							_setstack.setCount(1);
@@ -313,7 +313,7 @@ public class BloodgratewithdrawbloodProcedure {
 								_fluidHandler.drain(1000, IFluidHandler.FluidAction.EXECUTE);
 						}
 						if (entity instanceof LivingEntity _entity)
-							_entity.swing(InteractionHand.MAIN_HAND, true);
+							_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 						if (entity instanceof Player _player) {
 							ItemStack _setstack = new ItemStack(ButcheryModItems.INFECTED_BLOOD_BUCKET.get()).copy();
 							_setstack.setCount(1);
@@ -345,12 +345,12 @@ public class BloodgratewithdrawbloodProcedure {
 									_fluidHandler.drain(1000, IFluidHandler.FluidAction.EXECUTE);
 							}
 							if (entity instanceof LivingEntity _entity)
-								_entity.swing(InteractionHand.MAIN_HAND, true);
+								_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 							{
 								Entity _ent = entity;
 								if (!_ent.level().isClientSide() && _ent.level().getServer() != null) {
 									_ent.level().getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(), _ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null,
-											PermissionSet.ALL_PERMISSIONS, _ent.getName().getString(), _ent.getDisplayName(), _ent.level().getServer(), _ent), "/give @p bloodmagic:life_essence_bucket");
+											PermissionSet.ALL_PERMISSIONS, _ent.level().getServer(), _ent), "/give @p bloodmagic:life_essence_bucket");
 								}
 							}
 							if (world instanceof Level _level) {
@@ -391,12 +391,12 @@ public class BloodgratewithdrawbloodProcedure {
 									_fluidHandler.drain(1000, IFluidHandler.FluidAction.EXECUTE);
 							}
 							if (entity instanceof LivingEntity _entity)
-								_entity.swing(InteractionHand.MAIN_HAND, true);
+								_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 							{
 								Entity _ent = entity;
 								if (!_ent.level().isClientSide() && _ent.level().getServer() != null) {
 									_ent.level().getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(), _ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null,
-											PermissionSet.ALL_PERMISSIONS, _ent.getName().getString(), _ent.getDisplayName(), _ent.level().getServer(), _ent), "/give @p hexerei:blood_bucket");
+											PermissionSet.ALL_PERMISSIONS, _ent.level().getServer(), _ent), "/give @p hexerei:blood_bucket");
 								}
 							}
 							if (world instanceof Level _level) {
@@ -437,13 +437,13 @@ public class BloodgratewithdrawbloodProcedure {
 									_fluidHandler.drain(1000, IFluidHandler.FluidAction.EXECUTE);
 							}
 							if (entity instanceof LivingEntity _entity)
-								_entity.swing(InteractionHand.MAIN_HAND, true);
+								_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 							if (Math.random() <= 0.1) {
 								{
 									Entity _ent = entity;
 									if (!_ent.level().isClientSide() && _ent.level().getServer() != null) {
 										_ent.level().getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(),
-												_ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null, PermissionSet.ALL_PERMISSIONS, _ent.getName().getString(), _ent.getDisplayName(), _ent.level().getServer(), _ent), "/give @p vampirism:blood_bucket");
+												_ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null, PermissionSet.ALL_PERMISSIONS, _ent.level().getServer(), _ent), "/give @p vampirism:blood_bucket");
 									}
 								}
 							} else {
@@ -451,7 +451,7 @@ public class BloodgratewithdrawbloodProcedure {
 									Entity _ent = entity;
 									if (!_ent.level().isClientSide() && _ent.level().getServer() != null) {
 										_ent.level().getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(),
-												_ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null, PermissionSet.ALL_PERMISSIONS, _ent.getName().getString(), _ent.getDisplayName(), _ent.level().getServer(), _ent), "/give @p vampirism:impure_blood_bucket");
+												_ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null, PermissionSet.ALL_PERMISSIONS, _ent.level().getServer(), _ent), "/give @p vampirism:impure_blood_bucket");
 									}
 								}
 							}

@@ -34,7 +34,7 @@ public class WoodenspitrotisserieOnBlockRightClickedProcedure {
 			if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(TagKey.create(Registries.ITEM, Identifier.parse("forge:cleaver")))
 					|| (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(TagKey.create(Registries.ITEM, Identifier.parse("c:cleaver")))) {
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					int _value = 0;
 					BlockPos _pos = BlockPos.containing(x, y, z);
@@ -45,7 +45,7 @@ public class WoodenspitrotisserieOnBlockRightClickedProcedure {
 				if (world instanceof ServerLevel _level && _level.getServer() != null) {
 					Optional<CommandFunction<CommandSourceStack>> _fopt = _level.getServer().getFunctions().get(Identifier.parse("/loot spawn ~ ~-1 ~ loot butchery:blocks/pig_spitroast_drop"));
 					if (_fopt.isPresent())
-						_level.getServer().getFunctions().execute(_fopt.get(), new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, "", Component.literal(""), _level.getServer(), null));
+						_level.getServer().getFunctions().execute(_fopt.get(), new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, _level.getServer(), null));
 				}
 				if (world instanceof Level _level) {
 					if (!_level.isClientSide()) {

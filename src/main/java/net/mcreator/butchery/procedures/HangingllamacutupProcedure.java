@@ -76,7 +76,7 @@ public class HangingllamacutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						int _value = 2;
 						BlockPos _pos = BlockPos.containing(x, y, z);
@@ -156,7 +156,7 @@ public class HangingllamacutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						int _value = 4;
 						BlockPos _pos = BlockPos.containing(x, y, z);
@@ -303,7 +303,7 @@ public class HangingllamacutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						int _value = 5;
 						BlockPos _pos = BlockPos.containing(x, y, z);
@@ -327,7 +327,7 @@ public class HangingllamacutupProcedure {
 						}
 					}
 					if (world instanceof ServerLevel _level)
-						_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+						_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, PermissionSet.ALL_PERMISSIONS, _level.getServer(), null).withSuppressedOutput(),
 								"/loot spawn ~ ~-1 ~ loot butchery:blocks/llama_cut_2_drop");
 					if (!world.isClientSide() && world.getServer() != null) {
 						for (ItemStack itemstackiterator : world.getServer().reloadableRegistries().getLootTable(ResourceKey.create(Registries.LOOT_TABLE, Identifier.parse("butchery:blocks/llama_cut_2_drop")))
@@ -453,7 +453,7 @@ public class HangingllamacutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					world.setBlock(BlockPos.containing(x, y, z), Blocks.AIR.defaultBlockState(), 3);
 					world.levelEvent(2001, BlockPos.containing(x, y, z), Block.getId(ButcheryModBlocks.DRAINED_COW_CARCASS.get().defaultBlockState()));
 					world.levelEvent(2001, BlockPos.containing(x, y, z), Block.getId(Blocks.BONE_BLOCK.defaultBlockState()));
@@ -600,7 +600,7 @@ public class HangingllamacutupProcedure {
 						});
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					{
 						int _value = 3;
 						BlockPos _pos = BlockPos.containing(x, y, z);

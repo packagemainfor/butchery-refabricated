@@ -54,7 +54,7 @@ public class PlacesilverfishcarcassProcedure {
 					}
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				if (entity instanceof Player _player && !_player.level().isClientSide())
 					_player.sendSystemMessage(Component.literal("The silverfish is too small to hang.."));
 			}

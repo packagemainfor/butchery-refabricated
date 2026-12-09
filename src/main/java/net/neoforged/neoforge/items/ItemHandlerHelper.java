@@ -9,7 +9,7 @@ public final class ItemHandlerHelper {
 
 	public static void giveItemToPlayer(Player player, ItemStack stack) {
 		if (!stack.isEmpty()) {
-			player.getInventory().placeItemBackInInventory(stack);
+			player.getInventory().placeItemBackInInventory(stack, net.minecraft.util.Prediction.SERVER_ONLY);
 		}
 	}
 

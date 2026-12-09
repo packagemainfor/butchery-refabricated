@@ -11,10 +11,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {
-                "min": 5,
-                "max": 16
-              }
+              "count": { "type": "minecraft:uniform", "min_inclusive": 5, "max_inclusive": 16 }
             }
           ]
         }
@@ -30,10 +27,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {
-                "min": 5,
-                "max": 10
-              }
+              "count": { "type": "minecraft:uniform", "min_inclusive": 5, "max_inclusive": 10 }
             }
           ]
         }
@@ -49,10 +43,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {
-                "min": 5,
-                "max": 16
-              }
+              "count": { "type": "minecraft:uniform", "min_inclusive": 5, "max_inclusive": 16 }
             }
           ]
         }

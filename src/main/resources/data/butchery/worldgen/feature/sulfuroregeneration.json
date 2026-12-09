@@ -1,0 +1,25 @@
+{
+    "type":  "butchery:sulfuroregeneration",
+    "size":  4,
+    "discard_chance_on_air_exposure":  0,
+    "targets":  [
+                    {
+                        "target":  {
+                                       "predicate_type":  "tag_match",
+                                       "tag":  "minecraft:stone_ore_replaceables"
+                                   },
+                        "state":  {
+                                      "id":  "butchery:sulfur_ore"
+                                  }
+                    },
+                    {
+                        "target":  {
+                                       "predicate_type":  "tag_match",
+                                       "tag":  "minecraft:deepslate_ore_replaceables"
+                                   },
+                        "state":  {
+                                      "id":  "butchery:deepslate_sulfur_ore"
+                                  }
+                    }
+                ]
+}

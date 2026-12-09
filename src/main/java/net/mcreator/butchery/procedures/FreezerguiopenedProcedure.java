@@ -22,7 +22,7 @@ public class FreezerguiopenedProcedure {
 			return;
 		if (!entity.isShiftKeyDown()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 			{
 				int _value = 1;
 				BlockPos _pos = BlockPos.containing(x, y, z);

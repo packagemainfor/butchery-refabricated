@@ -34,7 +34,7 @@ public class CashregisterRightclickedOnBlockProcedure {
 					}
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				world.setBlock(
 						new BlockPos(entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getX(),
 								entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getY(),
@@ -43,7 +43,7 @@ public class CashregisterRightclickedOnBlockProcedure {
 				if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 					if (entity instanceof Player _player) {
 						ItemStack _stktoremove = new ItemStack(ButcheryModItems.CASH_REGISTER.get());
-						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 					}
 				}
 			}
@@ -57,7 +57,7 @@ public class CashregisterRightclickedOnBlockProcedure {
 					}
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				world.setBlock(
 						new BlockPos(entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getX(),
 								entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getY(),
@@ -66,7 +66,7 @@ public class CashregisterRightclickedOnBlockProcedure {
 				if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 					if (entity instanceof Player _player) {
 						ItemStack _stktoremove = new ItemStack(ButcheryModItems.CASH_REGISTER.get());
-						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 					}
 				}
 			}
@@ -80,7 +80,7 @@ public class CashregisterRightclickedOnBlockProcedure {
 					}
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				world.setBlock(
 						new BlockPos(
 								entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getX() - 1,
@@ -90,7 +90,7 @@ public class CashregisterRightclickedOnBlockProcedure {
 				if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 					if (entity instanceof Player _player) {
 						ItemStack _stktoremove = new ItemStack(ButcheryModItems.CASH_REGISTER.get());
-						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 					}
 				}
 			}
@@ -104,7 +104,7 @@ public class CashregisterRightclickedOnBlockProcedure {
 					}
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				world.setBlock(
 						new BlockPos(
 								entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getX() + 1,
@@ -114,13 +114,13 @@ public class CashregisterRightclickedOnBlockProcedure {
 				if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 					if (entity instanceof Player _player) {
 						ItemStack _stktoremove = new ItemStack(ButcheryModItems.CASH_REGISTER.get());
-						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 					}
 				}
 			}
 		} else if ((entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getDirection()) == Direction.UP) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 			if ((entity.getDirection()) == Direction.NORTH) {
 				if ((world.getBlockState(BlockPos.containing(x, y + 1, z))).getBlock() == Blocks.AIR) {
 					if (world instanceof Level _level) {
@@ -140,7 +140,7 @@ public class CashregisterRightclickedOnBlockProcedure {
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.CASH_REGISTER.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}
@@ -163,7 +163,7 @@ public class CashregisterRightclickedOnBlockProcedure {
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.CASH_REGISTER.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}
@@ -186,7 +186,7 @@ public class CashregisterRightclickedOnBlockProcedure {
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.CASH_REGISTER.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}
@@ -209,14 +209,14 @@ public class CashregisterRightclickedOnBlockProcedure {
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.CASH_REGISTER.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}
 			}
 		} else if ((entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(100)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getDirection()) == Direction.DOWN) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 			if ((entity.getDirection()) == Direction.NORTH) {
 				if ((world.getBlockState(BlockPos.containing(x, y - 1, z))).getBlock() == Blocks.AIR) {
 					if (world instanceof Level _level) {
@@ -236,7 +236,7 @@ public class CashregisterRightclickedOnBlockProcedure {
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.CASH_REGISTER.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}
@@ -259,7 +259,7 @@ public class CashregisterRightclickedOnBlockProcedure {
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.CASH_REGISTER.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}
@@ -282,7 +282,7 @@ public class CashregisterRightclickedOnBlockProcedure {
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.CASH_REGISTER.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}
@@ -305,7 +305,7 @@ public class CashregisterRightclickedOnBlockProcedure {
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModItems.CASH_REGISTER.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}

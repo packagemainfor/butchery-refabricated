@@ -19,16 +19,16 @@ public final class ButcheryLoot {
 				return;
 			}
 			if (key.identifier().equals(Identifier.parse("minecraft:chests/end_city_treasure"))) {
-				addTable(tableBuilder, "blocks/end_dragon_smithing_template");
+				addTable(tableBuilder, "blocks/end_dragon_smithing_template", registries);
 			}
 			if (key.identifier().equals(Identifier.parse("minecraft:chests/ancient_city"))) {
-				addTable(tableBuilder, "wardensmithingtemplate");
+				addTable(tableBuilder, "wardensmithingtemplate", registries);
 			}
 		});
 	}
 
-	private static void addTable(LootTable.Builder tableBuilder, String name) {
+	private static void addTable(LootTable.Builder tableBuilder, String name, net.minecraft.core.HolderLookup.Provider registries) {
 		tableBuilder.pool(LootPool.lootPool().add(NestedLootTable.lootTableReference(
-				ResourceKey.create(Registries.LOOT_TABLE, Identifier.fromNamespaceAndPath("butchery", name)))).build());
+				registries.lookupOrThrow(Registries.LOOT_TABLE).getOrThrow(ResourceKey.create(Registries.LOOT_TABLE, Identifier.fromNamespaceAndPath("butchery", name))))).build());
 	}
 }

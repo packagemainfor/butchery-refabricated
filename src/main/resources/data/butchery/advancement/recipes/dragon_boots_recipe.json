@@ -2,9 +2,7 @@
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_the_recipe": {
-      "conditions": {
-        "recipe": "butchery:dragon_boots_recipe"
-      },
+      "conditions": { "recipes": [ "butchery:dragon_boots_recipe" ] },
       "trigger": "minecraft:recipe_unlocked"
     },
     "has_ingredient_0": {

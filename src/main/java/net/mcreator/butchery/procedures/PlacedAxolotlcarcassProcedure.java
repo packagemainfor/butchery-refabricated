@@ -211,37 +211,37 @@ public class PlacedAxolotlcarcassProcedure {
 						}
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.PINK_AXOLOTL_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.PINK_AXOLOTL_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.PINK_AXOLOTL_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.BLUE_AXOLOTL_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.BLUE_AXOLOTL_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.BLUE_AXOLOTL_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.BROWN_AXOLOTL_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.BROWN_AXOLOTL_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.BROWN_AXOLOTL_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.CYAN_AXOLOTL_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.CYAN_AXOLOTL_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.CYAN_AXOLOTL_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.GOLD_AXOLOTL_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.GOLD_AXOLOTL_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.GOLD_AXOLOTL_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						}
 					}
@@ -398,7 +398,7 @@ public class PlacedAxolotlcarcassProcedure {
 							world.setBlock(_pos, _bs.setValue(_integerProp, _value), 3);
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == ButcheryModBlocks.HOOK.get()) {
 						if (world instanceof Level _level) {
 							if (!_level.isClientSide()) {
@@ -423,31 +423,31 @@ public class PlacedAxolotlcarcassProcedure {
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_PINK_AXOLOTL_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_PINK_AXOLOTL_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_BLUE_AXOLOTL_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_BLUE_AXOLOTL_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_BLUE_AXOLOTL_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_BROWN_AXOLOTL_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_BROWN_AXOLOTL_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_BROWN_AXOLOTL_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_CYAN_AXOLOTL_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_CYAN_AXOLOTL_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_CYAN_AXOLOTL_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_GOLD_AXOLOTL_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_GOLD_AXOLOTL_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_GOLD_AXOLOTL_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						}
 					}
@@ -485,7 +485,7 @@ public class PlacedAxolotlcarcassProcedure {
 				}
 				world.destroyBlock(BlockPos.containing(x, y, z), false);
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 			}
 		}
 	}

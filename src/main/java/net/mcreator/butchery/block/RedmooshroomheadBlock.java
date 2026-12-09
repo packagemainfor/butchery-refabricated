@@ -18,11 +18,6 @@ import net.minecraft.core.BlockPos;
 import com.mojang.serialization.MapCodec;
 public class RedmooshroomheadBlock extends FallingBlock {
 	public static final EnumProperty<Direction> FACING = HorizontalDirectionalBlock.FACING;
-	public static final MapCodec<RedmooshroomheadBlock> CODEC = simpleCodec(RedmooshroomheadBlock::new);
-	@Override
-	public MapCodec<RedmooshroomheadBlock> codec() {
-		return CODEC;
-	}
 	@Override
 	public int getDustColor(BlockState blockstate, BlockGetter world, BlockPos pos) {
 		return blockstate.getMapColor(world, pos).col;

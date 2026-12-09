@@ -56,11 +56,11 @@ public class FillsaltbasinProcedure {
 						}
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(Items.WATER_BUCKET);
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 						ButcheryMod.queueServerWork(3, () -> {
 							if (entity instanceof Player _player) {
@@ -104,11 +104,11 @@ public class FillsaltbasinProcedure {
 						}
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.OFF_HAND, true);
+						_entity.swing(InteractionHand.OFF_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(Items.WATER_BUCKET);
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 						ButcheryMod.queueServerWork(3, () -> {
 							if (entity instanceof Player _player) {

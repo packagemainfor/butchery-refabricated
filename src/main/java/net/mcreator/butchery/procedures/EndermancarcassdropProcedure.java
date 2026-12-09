@@ -12,7 +12,7 @@ import net.minecraft.world.level.storage.loot.LootParams;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.monster.Monster;
-import net.minecraft.world.entity.monster.EnderMan;
+import net.minecraft.world.entity.monster.Enderman;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.animal.Animal;
 import net.minecraft.world.entity.LivingEntity;
@@ -44,7 +44,7 @@ public class EndermancarcassdropProcedure {
 	private static void execute(@Nullable Event event, LevelAccessor world, double x, double y, double z, Entity entity, Entity sourceentity) {
 		if (entity == null || sourceentity == null)
 			return;
-		if (entity instanceof EnderMan || entity.getType().builtInRegistryHolder().is(TagKey.create(Registries.ENTITY_TYPE, Identifier.parse("forge:enderman"))) || entity.getType().builtInRegistryHolder().is(TagKey.create(Registries.ENTITY_TYPE, Identifier.parse("c:enderman")))) {
+		if (entity instanceof Enderman || entity.getType().builtInRegistryHolder().is(TagKey.create(Registries.ENTITY_TYPE, Identifier.parse("forge:enderman"))) || entity.getType().builtInRegistryHolder().is(TagKey.create(Registries.ENTITY_TYPE, Identifier.parse("c:enderman")))) {
 			if (!(entity instanceof LivingEntity _livEnt3 && _livEnt3.isBaby())) {
 				if (ButcheryconfigConfiguration.ENDERMAN_CARCASS.get() == true) {
 					if (ButcheryconfigConfiguration.SPECIFIC_TOOLS.get() == true) {

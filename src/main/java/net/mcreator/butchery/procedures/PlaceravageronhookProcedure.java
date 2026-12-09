@@ -45,7 +45,7 @@ public class PlaceravageronhookProcedure {
 				}
 				if ((world.getBlockState(BlockPos.containing(x, y - 1, z))).getBlock() == Blocks.AIR) {
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (entity instanceof Player _player && !_player.level().isClientSide())
 						_player.sendSystemMessage(Component.literal("The ravager is too large to hang."));
 				}

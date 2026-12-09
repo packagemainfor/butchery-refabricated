@@ -75,7 +75,7 @@ public class CreeperacidProcedure {
 					}
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				if (world instanceof ServerLevel _level)
 					_level.sendParticles(ParticleTypes.BUBBLE_POP, (x + 0.5), (y + 0.55), (z + 0.5), 20, 0.1, 0.1, 0.1, 0.1);
 				ButcheryMod.queueServerWork(20, () -> {

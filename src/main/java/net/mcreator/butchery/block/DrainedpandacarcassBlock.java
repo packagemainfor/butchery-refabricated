@@ -132,7 +132,7 @@ public class DrainedpandacarcassBlock extends Block implements EntityBlock {
 		Drained_carcass_placedProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ());
 	}
 	@Override
-	public void playerDestroy(Level world, Player entity, BlockPos pos, BlockState blockstate, BlockEntity blockEntity, ItemStack itemstack) {
+	public void playerDestroy(net.minecraft.server.level.ServerLevel world, net.minecraft.server.level.ServerPlayer entity, BlockPos pos, BlockState blockstate, BlockEntity blockEntity, ItemStack itemstack) {
 		super.playerDestroy(world, entity, pos, blockstate, blockEntity, itemstack);
 		DrainedPandacarcassbrokenProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ(), blockstate, entity);
 		}

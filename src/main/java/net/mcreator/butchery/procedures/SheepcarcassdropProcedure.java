@@ -69,7 +69,7 @@ public class SheepcarcassdropProcedure {
 									Entity _ent = entity;
 									if (!_ent.level().isClientSide() && _ent.level().getServer() != null) {
 										_ent.level().getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(),
-												_ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null, PermissionSet.ALL_PERMISSIONS, _ent.getName().getString(), _ent.getDisplayName(), _ent.level().getServer(), _ent),
+												_ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null, PermissionSet.ALL_PERMISSIONS, _ent.level().getServer(), _ent),
 												"/kill @e[type=item,nbt={Item:{id:\"minecraft:mutton\"}},distance=..20]");
 									}
 								}
@@ -91,7 +91,7 @@ public class SheepcarcassdropProcedure {
 								Entity _ent = entity;
 								if (!_ent.level().isClientSide() && _ent.level().getServer() != null) {
 									_ent.level().getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(), _ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null,
-											PermissionSet.ALL_PERMISSIONS, _ent.getName().getString(), _ent.getDisplayName(), _ent.level().getServer(), _ent), "/kill @e[type=item,nbt={Item:{id:\"minecraft:mutton\"}},distance=..20]");
+											PermissionSet.ALL_PERMISSIONS, _ent.level().getServer(), _ent), "/kill @e[type=item,nbt={Item:{id:\"minecraft:mutton\"}},distance=..20]");
 								}
 							}
 						});
@@ -112,7 +112,7 @@ public class SheepcarcassdropProcedure {
 									Entity _ent = entity;
 									if (!_ent.level().isClientSide() && _ent.level().getServer() != null) {
 										_ent.level().getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(),
-												_ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null, PermissionSet.ALL_PERMISSIONS, _ent.getName().getString(), _ent.getDisplayName(), _ent.level().getServer(), _ent),
+												_ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null, PermissionSet.ALL_PERMISSIONS, _ent.level().getServer(), _ent),
 												"/kill @e[type=item,nbt={Item:{id:\"minecraft:mutton\"}},distance=..20]");
 									}
 								}
@@ -135,7 +135,7 @@ public class SheepcarcassdropProcedure {
 									Entity _ent = entity;
 									if (!_ent.level().isClientSide() && _ent.level().getServer() != null) {
 										_ent.level().getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(),
-												_ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null, PermissionSet.ALL_PERMISSIONS, _ent.getName().getString(), _ent.getDisplayName(), _ent.level().getServer(), _ent),
+												_ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null, PermissionSet.ALL_PERMISSIONS, _ent.level().getServer(), _ent),
 												"/kill @e[type=item,nbt={Item:{id:\"minecraft:mutton\"}},distance=..20]");
 									}
 								}

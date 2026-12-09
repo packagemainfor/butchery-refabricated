@@ -3,18 +3,20 @@
  */
 package net.mcreator.butchery.init;
 
+import com.mojang.serialization.MapCodec;
+
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredHolder;
 
 import net.minecraft.world.level.levelgen.feature.Feature;
-import net.minecraft.core.registries.Registries;
+import net.minecraft.core.registries.BuiltInRegistries;
 
 import net.mcreator.butchery.world.features.SulfuroregenerationFeature;
 import net.mcreator.butchery.world.features.SaltdiscgenerationFeature;
 import net.mcreator.butchery.ButcheryMod;
 
 public class ButcheryModFeatures {
-	public static final DeferredRegister<Feature<?>> REGISTRY = DeferredRegister.create(Registries.FEATURE, ButcheryMod.MODID);
-	public static final DeferredHolder<Feature<?>, Feature<?>> SALTDISCGENERATION = REGISTRY.register("saltdiscgeneration", SaltdiscgenerationFeature::new);
-	public static final DeferredHolder<Feature<?>, Feature<?>> SULFUROREGENERATION = REGISTRY.register("sulfuroregeneration", SulfuroregenerationFeature::new);
+	public static final DeferredRegister<MapCodec<? extends Feature>> REGISTRY = DeferredRegister.create(BuiltInRegistries.FEATURE_TYPE, ButcheryMod.MODID);
+	public static final DeferredHolder<MapCodec<? extends Feature>, MapCodec<SaltdiscgenerationFeature>> SALTDISCGENERATION = REGISTRY.register("saltdiscgeneration", () -> SaltdiscgenerationFeature.CODEC);
+	public static final DeferredHolder<MapCodec<? extends Feature>, MapCodec<SulfuroregenerationFeature>> SULFUROREGENERATION = REGISTRY.register("sulfuroregeneration", () -> SulfuroregenerationFeature.CODEC);
 }

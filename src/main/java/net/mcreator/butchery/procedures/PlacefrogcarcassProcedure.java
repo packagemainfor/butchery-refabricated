@@ -74,13 +74,13 @@ public class PlacefrogcarcassProcedure {
 						}
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.GRAY_FROG_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.GRAY_FROG_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.GRAY_FROG_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						}
 					}
@@ -218,13 +218,13 @@ public class PlacefrogcarcassProcedure {
 						}
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.GREEN_FROG_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.GREEN_FROG_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.GREEN_FROG_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						}
 					}
@@ -362,13 +362,13 @@ public class PlacefrogcarcassProcedure {
 						}
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 						if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.ORANGE_FROG_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.ORANGE_FROG_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.ORANGE_FROG_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						}
 					}
@@ -507,7 +507,7 @@ public class PlacefrogcarcassProcedure {
 						}
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (!world.isClientSide()) {
 						BlockPos _bp = BlockPos.containing(x, y - 1, z);
 						BlockEntity _blockEntity = world.getBlockEntity(_bp);
@@ -523,19 +523,19 @@ public class PlacefrogcarcassProcedure {
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_GRAY_FROG_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_GRAY_FROG_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_GREEN_FROG_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_GREEN_FROG_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_GREEN_FROG_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_ORANGE_FROG_CARCASS.get().asItem()
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_ORANGE_FROG_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_ORANGE_FROG_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						}
 					}
@@ -674,7 +674,7 @@ public class PlacefrogcarcassProcedure {
 						}
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (!world.isClientSide()) {
 						BlockPos _bp = BlockPos.containing(x, y - 1, z);
 						BlockEntity _blockEntity = world.getBlockEntity(_bp);
@@ -690,7 +690,7 @@ public class PlacefrogcarcassProcedure {
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_GREEN_FROG_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_GREEN_FROG_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						}
 					}
@@ -820,7 +820,7 @@ public class PlacefrogcarcassProcedure {
 							world.setBlock(_pos, _bs.setValue(_integerProp, _value), 3);
 					}
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == ButcheryModBlocks.HOOK.get()) {
 						if (world instanceof Level _level) {
 							if (!_level.isClientSide()) {
@@ -845,7 +845,7 @@ public class PlacefrogcarcassProcedure {
 								|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_ORANGE_FROG_CARCASS.get().asItem()) {
 							if (entity instanceof Player _player) {
 								ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_ORANGE_FROG_CARCASS.get());
-								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+								_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 							}
 						}
 					}
@@ -984,7 +984,7 @@ public class PlacefrogcarcassProcedure {
 				}
 				world.destroyBlock(BlockPos.containing(x, y, z), false);
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 			}
 		} else if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == ButcheryModBlocks.METAL_TRAY.get()) {
 			if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_GRAY_FROG_CARCASS.get().asItem()
@@ -1008,7 +1008,7 @@ public class PlacefrogcarcassProcedure {
 					}
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				if (!world.isClientSide()) {
 					BlockPos _bp = BlockPos.containing(x, y - 1, z);
 					BlockEntity _blockEntity = world.getBlockEntity(_bp);
@@ -1024,7 +1024,7 @@ public class PlacefrogcarcassProcedure {
 							|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_GRAY_FROG_CARCASS.get().asItem()) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_GRAY_FROG_CARCASS.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}
@@ -1049,7 +1049,7 @@ public class PlacefrogcarcassProcedure {
 					}
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				if (!world.isClientSide()) {
 					BlockPos _bp = BlockPos.containing(x, y - 1, z);
 					BlockEntity _blockEntity = world.getBlockEntity(_bp);
@@ -1065,7 +1065,7 @@ public class PlacefrogcarcassProcedure {
 							|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_GREEN_FROG_CARCASS.get().asItem()) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_GREEN_FROG_CARCASS.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}
@@ -1090,7 +1090,7 @@ public class PlacefrogcarcassProcedure {
 					}
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				if (!world.isClientSide()) {
 					BlockPos _bp = BlockPos.containing(x, y - 1, z);
 					BlockEntity _blockEntity = world.getBlockEntity(_bp);
@@ -1106,7 +1106,7 @@ public class PlacefrogcarcassProcedure {
 							|| (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ButcheryModBlocks.DRAINED_ORANGE_FROG_CARCASS.get().asItem()) {
 						if (entity instanceof Player _player) {
 							ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.DRAINED_ORANGE_FROG_CARCASS.get());
-							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+							_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 						}
 					}
 				}

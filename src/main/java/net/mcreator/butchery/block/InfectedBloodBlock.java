@@ -8,6 +8,6 @@ import net.minecraft.world.level.block.LiquidBlock;
 import net.mcreator.butchery.init.ButcheryModFluids;
 public class InfectedBloodBlock extends LiquidBlock {
 	public InfectedBloodBlock(BlockBehaviour.Properties properties) {
-		super(ButcheryModFluids.INFECTED_BLOOD.get(), properties.mapColor(MapColor.WATER).strength(10f).noCollision().noLootTable().liquid().pushReaction(PushReaction.DESTROY).sound(SoundType.EMPTY).replaceable());
+		super(ButcheryModFluids.INFECTED_BLOOD.get(), properties.mapColor(MapColor.WATER).strength(10f).noCollision().noLootTable().liquid().pushReaction(PushReaction.POPPED).sound(SoundType.EMPTY).replaceable());
 	}
 }

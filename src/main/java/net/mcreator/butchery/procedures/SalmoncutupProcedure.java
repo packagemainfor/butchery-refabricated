@@ -60,7 +60,7 @@ public class SalmoncutupProcedure {
 					});
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				if (ModList.get().isLoaded("farmersdelight")) {
 					if (ButcheryconfigConfiguration.FARMERS_DELIGHT.get() == true) {
 						if (!world.isClientSide() && world.getServer() != null) {

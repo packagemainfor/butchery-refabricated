@@ -56,7 +56,7 @@ public class BasincollectsaltProcedure {
 					&& (blockstate.getBlock().getStateDefinition().getProperty("blockstate") instanceof IntegerProperty _getip5 ? blockstate.getValue(_getip5) : -1) == 7) {
 				if ((itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy()).getItem() == ButcheryModItems.SALT.get()) {
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (world instanceof LevelAccessor _ext && ButcheryCompat.getItemHandler(_ext, BlockPos.containing(x, y, z), null) instanceof IItemHandlerModifiable _itemHandlerModifiable) {
 						int _slotid = 0;
 						ItemStack _stk = _itemHandlerModifiable.getStackInSlot(_slotid).copy();
@@ -90,7 +90,7 @@ public class BasincollectsaltProcedure {
 							|| !((blockstate.getBlock().getStateDefinition().getProperty("blockstate") instanceof IntegerProperty _getip20 ? blockstate.getValue(_getip20) : -1) == 0))) {
 				if ((itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy()).getItem() == ButcheryModItems.SALT.get()) {
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 					if (entity instanceof Player _player && !_player.level().isClientSide())
 						_player.sendSystemMessage(Component.literal("The salt is too wet to remove. Wait until the water has evaporated."));
 				}

@@ -48,7 +48,7 @@ public class PlacespitroastProcedure {
 			}
 			if ((world.getBlockState(BlockPos.containing(x, y + 2, z))).getBlock() == Blocks.AIR && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.CAMPFIRE)) {
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				world.setBlock(BlockPos.containing(x, y + 2, z), (blockStateWithDirection(ButcheryModBlocks.WOODEN_SPIT_ROTISSERIE.get().defaultBlockState(), (entity.getDirection()))), 3);
 				if (world instanceof Level _level) {
 					if (!_level.isClientSide()) {
@@ -60,12 +60,12 @@ public class PlacespitroastProcedure {
 				if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 					if (entity instanceof Player _player) {
 						ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.WOODEN_SPIT_ROTISSERIE.get());
-						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 					}
 				}
 			} else if ((world.getBlockState(BlockPos.containing(x, y + 1, z))).getBlock() == Blocks.AIR && (world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.CAMPFIRE) {
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				world.setBlock(BlockPos.containing(x, y + 1, z), (blockStateWithDirection(ButcheryModBlocks.WOODEN_SPIT_ROTISSERIE.get().defaultBlockState(), (entity.getDirection()))), 3);
 				if (world instanceof Level _level) {
 					if (!_level.isClientSide()) {
@@ -77,7 +77,7 @@ public class PlacespitroastProcedure {
 				if (!(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false)) {
 					if (entity instanceof Player _player) {
 						ItemStack _stktoremove = new ItemStack(ButcheryModBlocks.WOODEN_SPIT_ROTISSERIE.get());
-						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 					}
 				}
 			}

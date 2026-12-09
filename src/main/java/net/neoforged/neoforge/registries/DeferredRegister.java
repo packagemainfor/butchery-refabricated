@@ -48,7 +48,6 @@ public class DeferredRegister<T> {
 			if (key.equals(Registries.ENTITY_TYPE)) return BuiltInRegistries.ENTITY_TYPE;
 			if (key.equals(Registries.SOUND_EVENT)) return BuiltInRegistries.SOUND_EVENT;
 			if (key.equals(Registries.CREATIVE_MODE_TAB)) return BuiltInRegistries.CREATIVE_MODE_TAB;
-			if (key.equals(Registries.FEATURE)) return BuiltInRegistries.FEATURE;
 			if (key.equals(Registries.MOB_EFFECT)) return BuiltInRegistries.MOB_EFFECT;
 			if (key.equals(Registries.MENU)) return BuiltInRegistries.MENU;
 			if (key.equals(Registries.PARTICLE_TYPE)) return BuiltInRegistries.PARTICLE_TYPE;

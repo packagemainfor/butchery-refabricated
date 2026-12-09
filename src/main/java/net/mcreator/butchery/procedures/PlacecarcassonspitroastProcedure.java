@@ -67,7 +67,7 @@ public class PlacecarcassonspitroastProcedure {
 					}
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					int _value = 1;
 					BlockPos _pos = BlockPos.containing(x, y, z);
@@ -91,7 +91,7 @@ public class PlacecarcassonspitroastProcedure {
 				if ((entity instanceof Player _plr ? _plr.getAbilities().instabuild : false) == false) {
 					if (entity instanceof Player _player) {
 						ItemStack _stktoremove = (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY);
-						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+						_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 					}
 				}
 				if ((world.getBlockState(BlockPos.containing(x, y - 1, z))).getBlock() == Blocks.CAMPFIRE) {
@@ -129,7 +129,7 @@ public class PlacecarcassonspitroastProcedure {
 					_cancellable.setCanceled(true);
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				if (entity instanceof Player _player && !_player.level().isClientSide())
 					_player.sendSystemMessage(Component.literal("You need to drain the carcass first.."));
 			}
@@ -143,7 +143,7 @@ public class PlacecarcassonspitroastProcedure {
 					_cancellable.setCanceled(true);
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				if (entity instanceof Player _player && !_player.level().isClientSide())
 					_player.sendSystemMessage(Component.literal("There's already a carcass on the rotisserie.."));
 			}
@@ -157,7 +157,7 @@ public class PlacecarcassonspitroastProcedure {
 					_cancellable.setCanceled(true);
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					int _value = 0;
 					BlockPos _pos = BlockPos.containing(x, y, z);
@@ -258,7 +258,7 @@ public class PlacecarcassonspitroastProcedure {
 					_cancellable.setCanceled(true);
 				}
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, true);
 				{
 					int _value = 0;
 					BlockPos _pos = BlockPos.containing(x, y, z);
