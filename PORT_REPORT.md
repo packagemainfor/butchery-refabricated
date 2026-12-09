@@ -47,6 +47,10 @@ Loom 1.19.7, Gradle 9.8.2, Java 25 (Mojang mappings), JEI 31.25.0.136
 - **Dedicated server:** client-only mixins were moved to the client section of
   the mixin config and client networking was split into `NetworkBridgeClient`,
   so the dedicated server now starts and generates a world.
+- **Structure data:** the palettes of the two structure NBT files were converted
+  from the old `Name`/`Properties` keys to the 26.3 `id`/`properties` format.
+  With the old keys the vindicator butcher house failed to load with
+  `Failed to read field ... No key id in MapLike`.
 
 ## Known losses and limits
 
