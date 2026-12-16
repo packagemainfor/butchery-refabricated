@@ -1,8 +1,9 @@
 # Porting notes - Butchery on Fabric 26.2
 
-Unofficial Fabric port of Butchery by Jmods. The original mod and assets are
-All Rights Reserved by Jmods; this repository is a port of that work and is not
-endorsed by the original author.
+Community Fabric port of Butchery by Jmods. The original mod and its assets are
+All Rights Reserved by Jmods; this repository is a port of that work, published
+under GPL-3.0 with Jmods' permission as detailed in [README.md](README.md#credit-and-permission).
+
 
 ## Result
 
