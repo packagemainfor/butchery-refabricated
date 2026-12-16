@@ -2,11 +2,11 @@ package net.mcreator.butchery.procedures;
 
 import net.minecraft.server.permissions.PermissionSet;
 import net.minecraft.world.item.enchantment.EnchantmentHelper;
-import net.neoforged.neoforge.event.entity.living.LivingDeathEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.bus.api.ICancellableEvent;
-import net.neoforged.bus.api.Event;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.living.LivingDeathEvent;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.ICancellableEvent;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.Event;
 
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.minecraft.world.level.storage.loot.LootParams;

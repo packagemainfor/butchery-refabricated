@@ -10,10 +10,10 @@ import com.mojang.serialization.MapCodec;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
-import net.neoforged.neoforge.client.extensions.common.IClientFluidTypeExtensions;
-import net.neoforged.neoforge.client.extensions.common.IClientItemExtensions;
-import net.neoforged.neoforge.fluids.FluidType;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.RegisterColorHandlersEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.extensions.common.IClientFluidTypeExtensions;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.extensions.common.IClientItemExtensions;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.fluids.FluidType;
 
 /** Stores client extension registrations for later use by renderers. */
 public final class ClientExtensions {

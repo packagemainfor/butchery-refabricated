@@ -3,7 +3,7 @@ package net.mcreator.butchery.mixin;
 import net.minecraft.advancements.AdvancementHolder;
 import net.minecraft.server.PlayerAdvancements;
 import net.minecraft.server.level.ServerPlayer;
-import net.neoforged.neoforge.event.entity.player.AdvancementEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.player.AdvancementEvent;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;

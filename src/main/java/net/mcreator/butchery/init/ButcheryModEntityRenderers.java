@@ -3,10 +3,10 @@
  */
 package net.mcreator.butchery.init;
 
-import net.neoforged.neoforge.client.event.EntityRenderersEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.api.distmarker.Dist;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.EntityRenderersEvent;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.api.distmarker.Dist;
 
 import net.mcreator.butchery.client.renderer.TurtleshellboatRenderer;
 

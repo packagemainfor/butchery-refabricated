@@ -12,8 +12,8 @@ import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.PacketFlow;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
-import net.neoforged.neoforge.network.handling.IPayloadContext;
-import net.neoforged.neoforge.network.handling.IPayloadHandler;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.network.handling.IPayloadContext;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.network.handling.IPayloadHandler;
 
 /** Registers MCreator's CustomPacketPayload messages with Fabric networking. */
 public final class NetworkBridge {
@@ -42,7 +42,7 @@ public final class NetworkBridge {
 			PayloadTypeRegistry.clientboundPlay().register(entry.type(), entry.codec());
 			ServerPlayNetworking.registerGlobalReceiver(entry.type(), (payload, context) -> {
 				IPayloadHandler handler = entry.serverHandler();
-				handler.handle(payload, new net.neoforged.neoforge.network.handling.PayloadContext(
+				handler.handle(payload, new net.mcreator.butchery.compat.neoforgeapi.neoforge.network.handling.PayloadContext(
 						PacketFlow.SERVERBOUND, context.player(), context.player().connection.connection));
 			});
 		}
@@ -56,7 +56,7 @@ public final class NetworkBridge {
 		for (Entry entry : ENTRIES) {
 			ClientPlayNetworking.registerGlobalReceiver(entry.type(), (payload, context) -> {
 				IPayloadHandler handler = entry.clientHandler();
-				handler.handle(payload, new net.neoforged.neoforge.network.handling.PayloadContext(
+				handler.handle(payload, new net.mcreator.butchery.compat.neoforgeapi.neoforge.network.handling.PayloadContext(
 						PacketFlow.CLIENTBOUND, context.player(), context.player().connection.connection));
 			});
 		}

@@ -2,8 +2,8 @@ package net.mcreator.butchery.mixin;
 
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.alchemy.PotionBrewing;
-import net.neoforged.neoforge.common.brewing.IBrewingRecipe;
-import net.neoforged.neoforge.event.brewing.RegisterBrewingRecipesEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.common.brewing.IBrewingRecipe;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.brewing.RegisterBrewingRecipesEvent;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;

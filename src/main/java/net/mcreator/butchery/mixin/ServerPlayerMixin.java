@@ -4,7 +4,7 @@ import java.util.OptionalInt;
 
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.MenuProvider;
-import net.neoforged.neoforge.event.entity.player.PlayerContainerEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.player.PlayerContainerEvent;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

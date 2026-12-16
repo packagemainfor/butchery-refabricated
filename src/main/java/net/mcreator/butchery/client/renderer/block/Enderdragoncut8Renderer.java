@@ -4,10 +4,10 @@ import net.minecraft.client.renderer.blockentity.state.BlockEntityRenderState;
 import net.minecraft.client.renderer.state.level.CameraRenderState;
 import net.minecraft.client.renderer.rendertype.RenderTypes;
 import net.minecraft.client.renderer.feature.ModelFeatureRenderer;
-import net.neoforged.neoforge.client.event.EntityRenderersEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.api.distmarker.Dist;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.EntityRenderersEvent;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.api.distmarker.Dist;
 
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.level.block.state.BlockState;

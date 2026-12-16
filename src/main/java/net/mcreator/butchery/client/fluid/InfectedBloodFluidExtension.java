@@ -2,11 +2,11 @@ package net.mcreator.butchery.client.fluid;
 
 import org.joml.Vector4f;
 
-import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
-import net.neoforged.neoforge.client.extensions.common.IClientFluidTypeExtensions;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.api.distmarker.Dist;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.extensions.common.IClientFluidTypeExtensions;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.api.distmarker.Dist;
 
 import net.minecraft.world.level.Level;
 import net.minecraft.world.entity.Entity;

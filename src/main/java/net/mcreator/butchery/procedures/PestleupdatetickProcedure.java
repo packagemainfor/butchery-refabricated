@@ -4,10 +4,10 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.tags.TagKey;
 import net.mcreator.butchery.compat.ButcheryCompat;
 import net.mcreator.butchery.compat.ButcheryData;
-import net.neoforged.neoforge.items.IItemHandlerModifiable;
-import net.neoforged.neoforge.items.IItemHandler;
-import net.neoforged.neoforge.common.extensions.ILevelExtension;
-import net.neoforged.neoforge.capabilities.Capabilities;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.IItemHandlerModifiable;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.IItemHandler;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.common.extensions.ILevelExtension;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.capabilities.Capabilities;
 
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.entity.BlockEntity;

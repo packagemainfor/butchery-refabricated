@@ -1,9 +1,9 @@
 package net.mcreator.butchery.network;
 
-import net.neoforged.neoforge.network.handling.IPayloadContext;
-import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.network.handling.IPayloadContext;
+import net.mcreator.butchery.compat.neoforgeapi.fml.event.lifecycle.FMLCommonSetupEvent;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
 
 import net.minecraft.world.level.Level;
 import net.minecraft.world.entity.player.Player;

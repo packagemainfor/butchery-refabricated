@@ -3,7 +3,7 @@ package net.mcreator.butchery.mixin;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.entity.AbstractFurnaceBlockEntity;
 import net.minecraft.world.level.block.entity.FuelValues;
-import net.neoforged.neoforge.event.furnace.FurnaceFuelBurnTimeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.furnace.FurnaceFuelBurnTimeEvent;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

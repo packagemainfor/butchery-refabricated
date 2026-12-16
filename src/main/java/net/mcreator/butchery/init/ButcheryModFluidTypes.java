@@ -3,10 +3,10 @@
  */
 package net.mcreator.butchery.init;
 
-import net.neoforged.neoforge.registries.NeoForgeRegistries;
-import net.neoforged.neoforge.registries.DeferredRegister;
-import net.neoforged.neoforge.registries.DeferredHolder;
-import net.neoforged.neoforge.fluids.FluidType;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.registries.NeoForgeRegistries;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.registries.DeferredRegister;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.registries.DeferredHolder;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.fluids.FluidType;
 
 import net.mcreator.butchery.fluid.types.InfectedBloodFluidType;
 import net.mcreator.butchery.fluid.types.BloodFluidType;

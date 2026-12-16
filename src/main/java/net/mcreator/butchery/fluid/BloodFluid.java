@@ -2,7 +2,7 @@ package net.mcreator.butchery.fluid;
 
 import org.apache.logging.log4j.core.util.Source;
 
-import net.neoforged.neoforge.fluids.BaseFlowingFluid;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.fluids.BaseFlowingFluid;
 
 import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.material.Fluid;

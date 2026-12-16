@@ -3,13 +3,13 @@
  */
 package net.mcreator.butchery.init;
 
-import net.neoforged.neoforge.registries.DeferredRegister;
-import net.neoforged.neoforge.registries.DeferredHolder;
-import net.neoforged.neoforge.items.wrapper.SidedInvWrapper;
-import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
-import net.neoforged.neoforge.capabilities.Capabilities;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.registries.DeferredRegister;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.registries.DeferredHolder;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.wrapper.SidedInvWrapper;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.capabilities.RegisterCapabilitiesEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.capabilities.Capabilities;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
 
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.entity.BlockEntity;

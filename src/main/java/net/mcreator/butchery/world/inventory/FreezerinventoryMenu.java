@@ -1,15 +1,15 @@
 package net.mcreator.butchery.world.inventory;
 
 import net.mcreator.butchery.compat.ButcheryCompat;
-import net.neoforged.neoforge.items.wrapper.InvWrapper;
-import net.neoforged.neoforge.items.SlotItemHandler;
-import net.neoforged.neoforge.items.ItemStackHandler;
-import net.neoforged.neoforge.items.IItemHandlerModifiable;
-import net.neoforged.neoforge.items.IItemHandler;
-import net.neoforged.neoforge.event.entity.player.PlayerContainerEvent;
-import net.neoforged.neoforge.capabilities.Capabilities;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.wrapper.InvWrapper;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.SlotItemHandler;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.ItemStackHandler;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.IItemHandlerModifiable;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.IItemHandler;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.player.PlayerContainerEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.capabilities.Capabilities;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
 
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BaseContainerBlockEntity;

@@ -1,7 +1,7 @@
 package net.mcreator.butchery.fluid.types;
 
-import net.neoforged.neoforge.fluids.FluidType;
-import net.neoforged.neoforge.common.SoundActions;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.fluids.FluidType;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.common.SoundActions;
 
 import net.minecraft.sounds.SoundEvents;
 

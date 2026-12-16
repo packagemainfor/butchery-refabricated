@@ -1,10 +1,10 @@
 package net.mcreator.butchery.procedures;
 
 import net.mcreator.butchery.compat.ButcheryCompat;
-import net.neoforged.neoforge.fluids.capability.IFluidHandler;
-import net.neoforged.neoforge.fluids.FluidStack;
-import net.neoforged.neoforge.common.extensions.ILevelExtension;
-import net.neoforged.neoforge.capabilities.Capabilities;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.fluids.capability.IFluidHandler;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.fluids.FluidStack;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.common.extensions.ILevelExtension;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.capabilities.Capabilities;
 
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.LevelAccessor;

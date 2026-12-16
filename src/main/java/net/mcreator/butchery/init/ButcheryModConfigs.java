@@ -1,14 +1,14 @@
 package net.mcreator.butchery.init;
 
-import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
-import net.neoforged.neoforge.client.gui.ConfigurationScreen;
-import net.neoforged.fml.event.lifecycle.FMLConstructModEvent;
-import net.neoforged.fml.config.ModConfig;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.fml.ModList;
-import net.neoforged.fml.ModContainer;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.api.distmarker.Dist;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.gui.IConfigScreenFactory;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.gui.ConfigurationScreen;
+import net.mcreator.butchery.compat.neoforgeapi.fml.event.lifecycle.FMLConstructModEvent;
+import net.mcreator.butchery.compat.neoforgeapi.fml.config.ModConfig;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.fml.ModList;
+import net.mcreator.butchery.compat.neoforgeapi.fml.ModContainer;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.api.distmarker.Dist;
 
 import net.mcreator.butchery.configuration.ButcheryconfigConfiguration;
 

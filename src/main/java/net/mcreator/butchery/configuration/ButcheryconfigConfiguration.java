@@ -1,6 +1,6 @@
 package net.mcreator.butchery.configuration;
 
-import net.neoforged.neoforge.common.ModConfigSpec;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.common.ModConfigSpec;
 
 public class ButcheryconfigConfiguration {
 	public static final ModConfigSpec.Builder BUILDER = new ModConfigSpec.Builder();

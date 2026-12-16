@@ -15,12 +15,12 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.entity.BlockEntity;
-import net.neoforged.neoforge.capabilities.Capabilities;
-import net.neoforged.neoforge.capabilities.CapabilityRegistry;
-import net.neoforged.neoforge.fluids.capability.IFluidHandler;
-import net.neoforged.neoforge.items.IItemHandler;
-import net.neoforged.neoforge.items.wrapper.InvWrapper;
-import net.neoforged.neoforge.items.wrapper.SidedInvWrapper;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.capabilities.Capabilities;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.capabilities.CapabilityRegistry;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.fluids.capability.IFluidHandler;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.IItemHandler;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.wrapper.InvWrapper;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.wrapper.SidedInvWrapper;
 
 /** Bridges NeoForge capability lookups onto vanilla containers and the mod's fluid tanks. */
 public final class ButcheryCompat {

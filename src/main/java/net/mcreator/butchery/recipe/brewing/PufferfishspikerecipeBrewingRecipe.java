@@ -1,9 +1,9 @@
 package net.mcreator.butchery.recipe.brewing;
 
-import net.neoforged.neoforge.event.brewing.RegisterBrewingRecipesEvent;
-import net.neoforged.neoforge.common.brewing.IBrewingRecipe;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.brewing.RegisterBrewingRecipesEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.common.brewing.IBrewingRecipe;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
 
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.alchemy.Potions;

@@ -5,9 +5,9 @@ import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
 import net.minecraft.client.Minecraft;
 import net.minecraft.resources.Identifier;
-import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
-import net.neoforged.neoforge.client.event.ClientTickEvent;
-import net.neoforged.neoforge.client.event.RenderGuiEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.ClientPlayerNetworkEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.ClientTickEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.RenderGuiEvent;
 
 /** Wires NeoForge-style client events to Fabric API callbacks. */
 public final class FabricClientEventBridge {

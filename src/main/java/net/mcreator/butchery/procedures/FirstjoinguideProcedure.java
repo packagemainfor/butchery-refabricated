@@ -1,10 +1,10 @@
 package net.mcreator.butchery.procedures;
 
 import net.minecraft.server.permissions.PermissionSet;
-import net.neoforged.neoforge.event.entity.player.PlayerEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.bus.api.Event;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.player.PlayerEvent;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.Event;
 
 import net.minecraft.world.entity.Entity;
 import net.minecraft.server.level.ServerLevel;

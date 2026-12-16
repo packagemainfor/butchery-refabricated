@@ -7,9 +7,9 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import net.neoforged.bus.api.Event;
-import net.neoforged.bus.api.EventPriority;
-import net.neoforged.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.Event;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.EventPriority;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
 
 /**
  * Tiny event bus used by the Fabric port in place of NeoForge's bus. Handlers are

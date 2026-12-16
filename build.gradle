@@ -66,3 +66,31 @@ tasks.register('printCompileClasspath') {
         println sourceSets.main.compileClasspath.asPath
     }
 }
+
+// NeoForge API classes are supplied at runtime by the API-provider mod (Forge Config API Port).
+// Bundling a copy here shadows the real API and breaks other mods, so never package them.
+// Our own stand-ins live in the private net.mcreator.butchery.compat.neoforgeapi package.
+jar {
+    exclude 'net/neoforged/**'
+}
+
+tasks.register('checkNoApiProviderClasses') {
+    dependsOn tasks.named('jar')
+    doLast {
+        def jarFile = tasks.named('jar').get().archiveFile.get().asFile
+        def bundled = []
+        new java.util.zip.ZipFile(jarFile).withCloseable { zip ->
+            zip.entries().each { entry ->
+                if (entry.name.startsWith('net/neoforged/')) {
+                    bundled << entry.name
+                }
+            }
+        }
+        assert bundled.isEmpty() : "Fabric jar bundles API-provider classes: ${bundled.take(5)}"
+        println "Verified ${jarFile.name}: no net/neoforged classes"
+    }
+}
+
+tasks.named('check') {
+    dependsOn 'checkNoApiProviderClasses'
+}

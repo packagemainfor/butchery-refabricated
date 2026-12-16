@@ -1,6 +1,6 @@
 package net.mcreator.butchery.block;
 import org.checkerframework.checker.units.qual.s;
-import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.RegisterColorHandlersEvent;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.CollisionContext;
