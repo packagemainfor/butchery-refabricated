@@ -1,13 +1,33 @@
 # Butchery - Fabric 26.3 port
 
-An **unofficial Fabric port** of [Butchery](https://modrinth.com/mod/butchery) by
+A community Fabric port of [Butchery](https://modrinth.com/mod/butchery) by
 **Jmods** ([source](https://github.com/MC-jmods/Butchery)), built for
 **Minecraft 26.3**.
 
-> This port is not affiliated with, endorsed by, or supported by Jmods.
-> The original mod, its code and its assets are **All Rights Reserved by Jmods**.
-> This repository only provides an unofficial Fabric build of that work; do not
-> report issues with it to the original author. No assets are relicensed here.
+## Credit and Permission
+
+This port is made by the community, not by Jmods. The original mod, Butchery,
+was created by **Jmods**:
+
+- Original source: https://github.com/MC-jmods/Butchery
+- Original Modrinth page: https://modrinth.com/mod/butchery
+
+The original mod, its code and its assets are **All Rights Reserved by Jmods**.
+They are not relicensed here.
+
+Jmods has given written permission for this port to exist and be published,
+on the conditions that the original is credited and linked and that this port
+follows the GPL-3.0 terms. From Discord, 2026-12-09 and 2026-12-12, quoted
+verbatim:
+
+> Package (2026-12-09): "Hey, the repo from 26.2 no longer exists and I made a new port so I'm wondering if I can also get permission (with credit and link of with the terms of a GPL-3.0 license as specified above)"
+
+> Jmods (2026-12-12, 10:19 AM): "Yeah no problem, like above as long as there's credit and a link to the original I have no issues"
+
+Under that permission, this port and the changes made for Fabric are licensed
+under the **GNU General Public License v3.0 (GPL-3.0)**. See [LICENSE](LICENSE).
+That permission covers this port only; the original mod remains All Rights
+Reserved by Jmods.
 
 ## What it does
 
@@ -54,9 +74,11 @@ Development runs:
 - `src/main/java` - ported Java sources
 - `src/main/resources` - data packs, assets, `fabric.mod.json`, mixins
 - `PORT_REPORT.md` - what the 26.3 port changed and its known limits
+- `docs/curseforge-description.md` - listing description
 
 ## License
 
-All Rights Reserved. See the note above: the original code and assets belong to
-Jmods. This port is distributed for personal use of the Fabric ecosystem and is
-not an official release.
+This port is licensed under the **GNU General Public License v3.0 (GPL-3.0)**
+under the permission described in [Credit and Permission](#credit-and-permission);
+see [LICENSE](LICENSE). The original mod and its assets are All Rights Reserved
+by Jmods and are not relicensed by this repository.

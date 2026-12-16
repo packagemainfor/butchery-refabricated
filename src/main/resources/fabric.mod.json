@@ -7,7 +7,7 @@
   "authors": [
     "Jmods"
   ],
-  "license": "All Rights Reserved",
+  "license": "GPL-3.0 (this port only; original mod and assets All Rights Reserved by Jmods, port published under GPL-3.0 with Jmods' permission)",
   "environment": "*",
   "entrypoints": {
     "main": [

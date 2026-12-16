@@ -1,10 +1,20 @@
-# Butchery - Unofficial Fabric 26.3 Port
+# Butchery - Fabric 26.3 port
 
-> **Unofficial port.** This is a community Fabric port of Butchery, originally
-> created by **Jmods**. It is not affiliated with, endorsed by or supported by
-> the original author. Please do not report issues with this port to Jmods.
-> The original mod, its code and its assets are **All Rights Reserved by
-> Jmods**; this port does not relicense anything.
+A community Fabric port of Butchery, originally created by **Jmods**. The
+original mod, its code and its assets are **All Rights Reserved by Jmods** and
+are not relicensed here. Please do not report issues with this port to Jmods.
+
+Jmods has given written permission for this port to exist and be published, on
+the conditions that the original is credited and linked and that this port
+follows the GPL-3.0 terms. From Discord, 2026-12-09 and 2026-12-12, quoted
+verbatim:
+
+> Package (2026-12-09): "Hey, the repo from 26.2 no longer exists and I made a new port so I'm wondering if I can also get permission (with credit and link of with the terms of a GPL-3.0 license as specified above)"
+
+> Jmods (2026-12-12, 10:19 AM): "Yeah no problem, like above as long as there's credit and a link to the original I have no issues"
+
+Under that permission, this port is licensed under the **GNU General Public
+License v3.0 (GPL-3.0)**; the original mod remains All Rights Reserved by Jmods.
 
 Butchery makes harvesting mobs and animals much more immersive. Instead of
 simply killing a mob, you can finish it with the Butcher's Knife: the mob drops
@@ -59,6 +69,6 @@ drain, skin and cut up the corpse for meat, leather and parts.
 
 ## License
 
-All Rights Reserved. The original code and assets belong to Jmods. This
-unofficial port is distributed for use in the Fabric ecosystem and is not an
-official release of the mod.
+This port is licensed under the **GNU General Public License v3.0 (GPL-3.0)**
+with Jmods' permission, as detailed above. The original code and assets belong
+to Jmods and remain All Rights Reserved; they are not relicensed by this port.
