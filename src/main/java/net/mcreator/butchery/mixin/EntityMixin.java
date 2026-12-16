@@ -1,7 +1,7 @@
 package net.mcreator.butchery.mixin;
 
 import net.minecraft.world.entity.Entity;
-import net.neoforged.neoforge.event.tick.EntityTickEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.tick.EntityTickEvent;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

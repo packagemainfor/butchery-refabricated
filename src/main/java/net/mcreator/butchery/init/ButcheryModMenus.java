@@ -3,11 +3,11 @@
  */
 package net.mcreator.butchery.init;
 
-import net.neoforged.neoforge.registries.DeferredRegister;
-import net.neoforged.neoforge.registries.DeferredHolder;
-import net.neoforged.neoforge.network.PacketDistributor;
-import net.neoforged.neoforge.common.extensions.IMenuTypeExtension;
-import net.neoforged.neoforge.client.network.ClientPacketDistributor;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.registries.DeferredRegister;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.registries.DeferredHolder;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.network.PacketDistributor;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.common.extensions.IMenuTypeExtension;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.network.ClientPacketDistributor;
 
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.inventory.MenuType;

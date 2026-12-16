@@ -3,8 +3,8 @@
  */
 package net.mcreator.butchery.init;
 
-import net.neoforged.neoforge.registries.DeferredRegister;
-import net.neoforged.neoforge.registries.DeferredHolder;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.registries.DeferredRegister;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.registries.DeferredHolder;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.core.particles.SimpleParticleType;

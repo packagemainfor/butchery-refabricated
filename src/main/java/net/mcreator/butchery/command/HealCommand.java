@@ -3,10 +3,10 @@ package net.mcreator.butchery.command;
 import net.minecraft.server.permissions.Permissions;
 import org.checkerframework.checker.units.qual.s;
 
-import net.neoforged.neoforge.event.RegisterCommandsEvent;
-import net.neoforged.neoforge.common.util.FakePlayerFactory;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.RegisterCommandsEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.common.util.FakePlayerFactory;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
 
 import net.minecraft.world.level.Level;
 import net.minecraft.world.entity.Entity;

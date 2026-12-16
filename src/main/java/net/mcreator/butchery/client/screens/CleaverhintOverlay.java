@@ -2,11 +2,11 @@ package net.mcreator.butchery.client.screens;
 
 import org.checkerframework.checker.units.qual.h;
 
-import net.neoforged.neoforge.client.event.RenderGuiEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.bus.api.EventPriority;
-import net.neoforged.api.distmarker.Dist;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.RenderGuiEvent;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.EventPriority;
+import net.mcreator.butchery.compat.neoforgeapi.api.distmarker.Dist;
 
 import net.minecraft.world.level.Level;
 import net.minecraft.world.entity.player.Player;

@@ -21,11 +21,11 @@ import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.world.entity.player.Player;
-import net.neoforged.api.distmarker.Dist;
-import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
-import net.neoforged.fml.event.lifecycle.FMLConstructModEvent;
-import net.neoforged.fml.loading.FMLEnvironment;
-import net.neoforged.neoforge.network.handling.IPayloadHandler;
+import net.mcreator.butchery.compat.neoforgeapi.api.distmarker.Dist;
+import net.mcreator.butchery.compat.neoforgeapi.fml.event.lifecycle.FMLCommonSetupEvent;
+import net.mcreator.butchery.compat.neoforgeapi.fml.event.lifecycle.FMLConstructModEvent;
+import net.mcreator.butchery.compat.neoforgeapi.fml.loading.FMLEnvironment;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.network.handling.IPayloadHandler;
 
 import net.mcreator.butchery.compat.ButcheryData;
 import net.mcreator.butchery.compat.ButcheryLoot;
@@ -64,7 +64,7 @@ public class ButcheryMod implements ModInitializer {
 		EventBus.post(new FMLConstructModEvent());
 		EventBus.post(new FMLCommonSetupEvent());
 
-		net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent attributeEvent = new net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent();
+		net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.EntityAttributeCreationEvent attributeEvent = new net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.EntityAttributeCreationEvent();
 		EventBus.post(attributeEvent);
 		attributeEvent.getAttributes().forEach((type, supplier) -> {
 			@SuppressWarnings("unchecked")

@@ -3,12 +3,12 @@ package net.mcreator.butchery.procedures;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.tags.TagKey;
 import net.mcreator.butchery.compat.ButcheryCompat;
-import net.neoforged.neoforge.items.IItemHandlerModifiable;
-import net.neoforged.neoforge.event.tick.PlayerTickEvent;
-import net.neoforged.neoforge.capabilities.Capabilities;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.bus.api.Event;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.IItemHandlerModifiable;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.tick.PlayerTickEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.capabilities.Capabilities;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.Event;
 
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.item.ItemStack;

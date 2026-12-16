@@ -3,16 +3,16 @@
  */
 package net.mcreator.butchery.init;
 
-import net.neoforged.neoforge.registries.DeferredRegister;
-import net.neoforged.neoforge.registries.DeferredItem;
-import net.neoforged.neoforge.registries.DeferredHolder;
-import net.neoforged.neoforge.fluids.capability.wrappers.FluidBucketWrapper;
-import net.neoforged.neoforge.client.event.RegisterRangeSelectItemModelPropertyEvent;
-import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
-import net.neoforged.neoforge.capabilities.Capabilities;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.api.distmarker.Dist;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.registries.DeferredRegister;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.registries.DeferredItem;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.registries.DeferredHolder;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.fluids.capability.wrappers.FluidBucketWrapper;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.RegisterRangeSelectItemModelPropertyEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.capabilities.RegisterCapabilitiesEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.capabilities.Capabilities;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.api.distmarker.Dist;
 
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.item.Rarity;

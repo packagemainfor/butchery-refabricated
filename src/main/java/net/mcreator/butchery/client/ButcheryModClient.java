@@ -2,16 +2,16 @@ package net.mcreator.butchery.client;
 
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
-import net.neoforged.neoforge.client.event.ClientTickEvent;
-import net.neoforged.neoforge.client.event.EntityRenderersEvent;
-import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
-import net.neoforged.neoforge.client.event.RegisterItemModelsEvent;
-import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
-import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
-import net.neoforged.neoforge.client.event.RegisterParticleProvidersEvent;
-import net.neoforged.neoforge.client.event.RegisterRangeSelectItemModelPropertyEvent;
-import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
+import net.mcreator.butchery.compat.neoforgeapi.fml.event.lifecycle.FMLClientSetupEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.ClientTickEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.EntityRenderersEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.RegisterColorHandlersEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.RegisterItemModelsEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.RegisterKeyMappingsEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.RegisterMenuScreensEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.RegisterParticleProvidersEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.event.RegisterRangeSelectItemModelPropertyEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
 
 import net.mcreator.butchery.ButcheryMod;
 import net.mcreator.butchery.compat.ClientRecipeLoader;

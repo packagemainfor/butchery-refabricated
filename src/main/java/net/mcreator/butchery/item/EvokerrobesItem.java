@@ -2,7 +2,7 @@ package net.mcreator.butchery.item;
 
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.Holder;
-import net.neoforged.neoforge.registries.DeferredHolder;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.registries.DeferredHolder;
 
 import net.minecraft.world.item.equipment.EquipmentAssets;
 import net.minecraft.world.item.equipment.ArmorType;

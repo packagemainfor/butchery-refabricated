@@ -11,15 +11,15 @@ import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 import net.fabricmc.fabric.api.event.player.UseItemCallback;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionResult;
-import net.neoforged.neoforge.event.RegisterCommandsEvent;
-import net.neoforged.neoforge.event.entity.living.LivingDamageEvent;
-import net.neoforged.neoforge.event.entity.living.LivingDeathEvent;
-import net.neoforged.neoforge.event.entity.living.MobEffectEvent;
-import net.neoforged.neoforge.event.entity.player.PlayerEvent;
-import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
-import net.neoforged.neoforge.event.level.BlockEvent;
-import net.neoforged.neoforge.event.tick.PlayerTickEvent;
-import net.neoforged.neoforge.event.tick.ServerTickEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.RegisterCommandsEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.living.LivingDamageEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.living.LivingDeathEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.living.MobEffectEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.player.PlayerEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.player.PlayerInteractEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.level.BlockEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.tick.PlayerTickEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.tick.ServerTickEvent;
 
 /** Wires NeoForge-style events to Fabric API callbacks. */
 public final class FabricEventBridge {
@@ -72,7 +72,7 @@ public final class FabricEventBridge {
 		CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> EventBus.post(new RegisterCommandsEvent(dispatcher)));
 
 		net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents.ENTITY_LOAD.register((entity, level) ->
-				EventBus.post(new net.neoforged.neoforge.event.entity.EntityJoinLevelEvent(entity, level)));
+				EventBus.post(new net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.EntityJoinLevelEvent(entity, level)));
 		net.fabricmc.fabric.api.entity.event.v1.ServerEntityLevelChangeEvents.AFTER_PLAYER_CHANGE_LEVEL.register((player, origin, destination) ->
 				EventBus.post(new PlayerEvent.PlayerChangedDimensionEvent(player)));
 

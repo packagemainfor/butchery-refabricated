@@ -3,9 +3,9 @@
  */
 package net.mcreator.butchery.init;
 
-import net.neoforged.neoforge.event.furnace.FurnaceFuelBurnTimeEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.furnace.FurnaceFuelBurnTimeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
 
 import net.minecraft.world.item.ItemStack;
 

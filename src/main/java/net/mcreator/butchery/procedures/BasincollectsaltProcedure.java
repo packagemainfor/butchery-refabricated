@@ -2,14 +2,14 @@ package net.mcreator.butchery.procedures;
 
 import net.minecraft.core.registries.Registries;
 import net.mcreator.butchery.compat.ButcheryCompat;
-import net.neoforged.neoforge.items.IItemHandlerModifiable;
-import net.neoforged.neoforge.items.IItemHandler;
-import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
-import net.neoforged.neoforge.common.extensions.ILevelExtension;
-import net.neoforged.neoforge.capabilities.Capabilities;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.bus.api.Event;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.IItemHandlerModifiable;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.IItemHandler;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.player.PlayerInteractEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.common.extensions.ILevelExtension;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.capabilities.Capabilities;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.Event;
 
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.BlockState;

@@ -1,6 +1,6 @@
 package net.mcreator.butchery.entity;
 
-import net.neoforged.neoforge.event.entity.RegisterSpawnPlacementsEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.RegisterSpawnPlacementsEvent;
 
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.level.Level;

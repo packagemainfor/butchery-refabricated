@@ -10,8 +10,8 @@ import java.util.List;
 import java.util.jar.JarEntry;
 import java.util.jar.JarFile;
 
-import net.neoforged.api.distmarker.Dist;
-import net.neoforged.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.api.distmarker.Dist;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
 
 /**
  * Finds @EventBusSubscriber classes in the mod's own package tree so the

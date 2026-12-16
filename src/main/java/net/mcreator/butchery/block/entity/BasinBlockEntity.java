@@ -1,6 +1,6 @@
 package net.mcreator.butchery.block.entity;
 
-import net.neoforged.neoforge.fluids.capability.templates.FluidTank;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.fluids.capability.templates.FluidTank;
 
 import net.minecraft.world.level.storage.ValueOutput;
 import net.minecraft.world.level.storage.ValueInput;

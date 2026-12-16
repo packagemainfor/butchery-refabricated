@@ -20,14 +20,14 @@ import net.minecraft.world.level.storage.ValueOutput;
 
 import net.mcreator.butchery.ButcheryMod;
 import net.mcreator.butchery.compat.NetworkBridge;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
-import net.neoforged.neoforge.common.util.ValueIOSerializable;
-import net.neoforged.neoforge.event.entity.player.PlayerEvent;
-import net.neoforged.neoforge.event.tick.PlayerTickEvent;
-import net.neoforged.neoforge.network.PacketDistributor;
-import net.neoforged.neoforge.network.handling.IPayloadContext;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.fml.event.lifecycle.FMLCommonSetupEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.common.util.ValueIOSerializable;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.player.PlayerEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.tick.PlayerTickEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.network.PacketDistributor;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.network.handling.IPayloadContext;
 
 @EventBusSubscriber
 public class ButcheryModVariables {

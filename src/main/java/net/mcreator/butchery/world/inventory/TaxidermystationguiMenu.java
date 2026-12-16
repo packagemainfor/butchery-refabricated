@@ -1,13 +1,13 @@
 package net.mcreator.butchery.world.inventory;
 
 import net.mcreator.butchery.compat.ButcheryCompat;
-import net.neoforged.neoforge.items.wrapper.InvWrapper;
-import net.neoforged.neoforge.items.SlotItemHandler;
-import net.neoforged.neoforge.items.ItemStackHandler;
-import net.neoforged.neoforge.items.IItemHandlerModifiable;
-import net.neoforged.neoforge.items.IItemHandler;
-import net.neoforged.neoforge.client.network.ClientPacketDistributor;
-import net.neoforged.neoforge.capabilities.Capabilities;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.wrapper.InvWrapper;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.SlotItemHandler;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.ItemStackHandler;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.IItemHandlerModifiable;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.IItemHandler;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.client.network.ClientPacketDistributor;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.capabilities.Capabilities;
 
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BaseContainerBlockEntity;

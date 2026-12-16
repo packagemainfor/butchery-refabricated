@@ -1,11 +1,11 @@
 package net.mcreator.butchery.jei_recipes;
 
-import net.neoforged.neoforge.registries.RegisterEvent;
-import net.neoforged.neoforge.registries.NeoForgeRegistries;
-import net.neoforged.neoforge.common.crafting.IngredientType;
-import net.neoforged.neoforge.common.crafting.ICustomIngredient;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.bus.api.SubscribeEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.registries.RegisterEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.registries.NeoForgeRegistries;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.common.crafting.IngredientType;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.common.crafting.ICustomIngredient;
+import net.mcreator.butchery.compat.neoforgeapi.fml.common.EventBusSubscriber;
+import net.mcreator.butchery.compat.neoforgeapi.bus.api.SubscribeEvent;
 
 import net.minecraft.world.item.crafting.display.SlotDisplay;
 import net.minecraft.world.item.crafting.Ingredient;

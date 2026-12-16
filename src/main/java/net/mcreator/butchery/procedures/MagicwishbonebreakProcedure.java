@@ -1,7 +1,7 @@
 package net.mcreator.butchery.procedures;
 
 import net.minecraft.world.entity.EntityTypes;
-import net.neoforged.neoforge.items.ItemHandlerHelper;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.ItemHandlerHelper;
 
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.level.LevelAccessor;

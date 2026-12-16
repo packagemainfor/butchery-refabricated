@@ -2,7 +2,7 @@ package net.mcreator.butchery.mixin;
 
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
-import net.neoforged.neoforge.event.entity.player.ItemEntityPickupEvent;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.event.entity.player.ItemEntityPickupEvent;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

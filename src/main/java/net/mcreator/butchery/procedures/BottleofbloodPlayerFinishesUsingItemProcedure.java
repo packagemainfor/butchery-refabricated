@@ -1,6 +1,6 @@
 package net.mcreator.butchery.procedures;
 
-import net.neoforged.neoforge.items.ItemHandlerHelper;
+import net.mcreator.butchery.compat.neoforgeapi.neoforge.items.ItemHandlerHelper;
 
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.ItemStack;
