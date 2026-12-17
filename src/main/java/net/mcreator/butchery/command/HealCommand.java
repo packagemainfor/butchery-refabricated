@@ -20,7 +20,7 @@ import net.mcreator.butchery.procedures.HealcommandProcedure;
 public class HealCommand {
 	@SubscribeEvent
 	public static void registerCommand(RegisterCommandsEvent event) {
-		event.getDispatcher().register(Commands.literal("heal").requires(s -> s.permissions().hasPermission(Permissions.COMMANDS_OWNER)).executes(arguments -> {
+		event.getDispatcher().register(Commands.literal("heal").requires(Commands.hasPermission(new net.minecraft.server.permissions.PermissionCheck.Require(Permissions.COMMANDS_OWNER))).executes(arguments -> {
 			Level world = arguments.getSource().getLevel();
 			double x = arguments.getSource().getPosition().x();
 			double y = arguments.getSource().getPosition().y();

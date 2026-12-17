@@ -18,7 +18,7 @@ public final class FabricClientEventBridge {
 		ClientTickEvents.END_CLIENT_TICK.register(client -> EventBus.post(new ClientTickEvent.Post()));
 		ClientTickEvents.START_CLIENT_TICK.register(client -> EventBus.post(new ClientTickEvent.Pre()));
 		HudElementRegistry.addLast(Identifier.fromNamespaceAndPath("butchery", "gui_overlay"),
-				(gui, deltaTracker) -> EventBus.post(new RenderGuiEvent.Pre(gui)));
+				gui -> EventBus.post(new RenderGuiEvent.Pre(gui)));
 		ClientPlayConnectionEvents.DISCONNECT.register((handler, client) -> {
 			if (Minecraft.getInstance().player != null) {
 				EventBus.post(new ClientPlayerNetworkEvent.LoggingOut(Minecraft.getInstance().player));

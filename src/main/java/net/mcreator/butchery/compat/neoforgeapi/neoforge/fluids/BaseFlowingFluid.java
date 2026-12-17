@@ -12,22 +12,13 @@ public abstract class BaseFlowingFluid extends FlowingFluid {
 	protected final Properties properties;
 
 	protected BaseFlowingFluid(Properties properties) {
+		super(net.minecraft.world.level.material.Fluid.Properties.of().explosionResistance(properties.explosionResistance));
 		this.properties = properties;
 	}
 
 	@Override
-	public Fluid getFlowing() {
-		return properties.flowing.get();
-	}
-
-	@Override
-	public Fluid getSource() {
-		return properties.source.get();
-	}
-
-	@Override
-	public Item getBucket() {
-		return properties.bucket == null ? net.minecraft.world.item.Items.AIR : properties.bucket.get();
+	public net.minecraft.resources.ResourceKey<Item> getBucket() {
+		return net.minecraft.core.registries.BuiltInRegistries.ITEM.getResourceKey(properties.bucket == null ? net.minecraft.world.item.Items.AIR : properties.bucket.get()).orElseThrow();
 	}
 
 	@Override
@@ -61,8 +52,8 @@ public abstract class BaseFlowingFluid extends FlowingFluid {
 
 	@Override
 	protected boolean canBeReplacedWith(net.minecraft.world.level.material.FluidState state, net.minecraft.world.level.BlockGetter level, net.minecraft.core.BlockPos pos,
-			net.minecraft.world.level.material.Fluid fluid, net.minecraft.core.Direction direction) {
-		return direction == net.minecraft.core.Direction.DOWN && !fluid.isSame(getSource());
+			net.minecraft.world.level.material.FluidState fluid, net.minecraft.core.Direction direction) {
+		return direction == net.minecraft.core.Direction.DOWN && fluid.getType() != properties.source.get();
 	}
 
 	@Override

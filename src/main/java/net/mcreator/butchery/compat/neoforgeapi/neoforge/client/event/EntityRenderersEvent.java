@@ -16,11 +16,11 @@ import net.mcreator.butchery.compat.neoforgeapi.bus.api.Event;
 public abstract class EntityRenderersEvent extends Event {
 	public static class RegisterRenderers extends EntityRenderersEvent {
 		public <T extends net.minecraft.world.entity.Entity> void registerEntityRenderer(EntityType<? extends T> type, EntityRendererProvider<T> provider) {
-			net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry.register(type, provider);
+			net.minecraft.client.renderer.entity.EntityRenderers.register(net.minecraft.client.core.registries.BuiltInClientRegistries.ENTITY_RENDERER, type, provider);
 		}
 
 		public <E extends net.minecraft.world.level.block.entity.BlockEntity, S extends net.minecraft.client.renderer.blockentity.state.BlockEntityRenderState> void registerBlockEntityRenderer(BlockEntityType<E> type, BlockEntityRendererProvider<? super E, ? super S> provider) {
-			net.fabricmc.fabric.api.client.rendering.v1.BlockEntityRendererRegistry.register(type, provider);
+			net.minecraft.client.renderer.blockentity.BlockEntityRenderers.register((net.minecraft.core.WritableRegistry<net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider<?, ?>>) net.minecraft.client.core.registries.BuiltInClientRegistries.BLOCK_ENTITY_RENDERER, type, provider);
 		}
 	}
 

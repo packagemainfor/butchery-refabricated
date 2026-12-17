@@ -52,7 +52,7 @@ public class WoodenspitrotisserieBlockEntity extends RandomizableContainerBlockE
 	}
 
 	@Override
-	public CompoundTag getUpdateTag(HolderLookup.Provider lookupProvider) {
+	public CompoundTag getUpdateTag(net.minecraft.core.HolderGetter.Provider lookupProvider) {
 		return this.saveWithFullMetadata(lookupProvider);
 	}
 

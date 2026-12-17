@@ -3,11 +3,11 @@ import net.minecraft.world.level.material.PushReaction;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.LiquidBlock;
 import net.mcreator.butchery.init.ButcheryModFluids;
 public class InfectedBloodBlock extends LiquidBlock {
 	public InfectedBloodBlock(BlockBehaviour.Properties properties) {
-		super(ButcheryModFluids.INFECTED_BLOOD.get(), properties.mapColor(MapColor.WATER).strength(10f).noCollision().noLootTable().liquid().pushReaction(PushReaction.POPPED).sound(SoundType.EMPTY).replaceable());
+		super(ButcheryModFluids.INFECTED_BLOOD.get(), properties.mapColor(MapColor.WATER).strength(10f).noCollision().noLootTable().liquid().pushReaction(PushReaction.POPPED).noSound().replaceable());
 	}
 }

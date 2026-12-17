@@ -3,6 +3,7 @@ import org.checkerframework.checker.units.qual.s;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.block.state.StateDefinition;
@@ -24,7 +25,7 @@ public class CamelskeletonBlock extends Block implements EntityBlock {
 	public static final IntegerProperty BLOCKSTATE = IntegerProperty.create("blockstate", 0, 1);
 	public static final EnumProperty<Direction> FACING = HorizontalDirectionalBlock.FACING;
 	public CamelskeletonBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.BONE_BLOCK).strength(1f, 10f).lightLevel(s -> (new Object() {
+		super(properties.sound(BlockSoundSets.BONE_BLOCK).strength(1f, 10f).lightLevel(s -> (new Object() {
 			public int getLightLevel() {
 				if (s.getValue(BLOCKSTATE) == 1)
 					return 0;

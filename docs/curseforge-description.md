@@ -1,4 +1,4 @@
-# Butchery - Fabric 26.3 port
+# Butchery - Fabric 26.4 port
 
 A community Fabric port of Butchery, originally created by **Jmods**. The
 original mod, its code and its assets are **All Rights Reserved by Jmods** and
@@ -39,15 +39,15 @@ drain, skin and cut up the corpse for meat, leather and parts.
 
 ## Requirements
 
-- **Minecraft 26.3** (Java Edition)
+- **Minecraft 26.4** (Java Edition)
 - **Fabric Loader** 0.20.1 or newer
-- **Fabric API** 0.169.0+26.3 (or newer for 26.3)
+- **Fabric API** 0.169.4+26.4 (or newer for 26.4)
 - **Java 25**
 - JEI is optional; the recipe integration is compile-time only
 
 ## Known limits of this port
 
-- **Brewing recipes do not work.** 26.3 removed `PotionBrewing` and made
+- **Brewing recipes do not work.** Recent Minecraft removed `PotionBrewing` and made
   brewing a data-driven recipe type. The custom brewing recipes (bat wing, bee
   wings, pufferfish spike, sulfuric acid, magic wishbone, bottled poison) are
   not applied by the brewing stand.

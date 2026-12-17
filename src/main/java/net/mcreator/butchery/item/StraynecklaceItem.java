@@ -28,7 +28,7 @@ import java.util.Map;
 
 public abstract class StraynecklaceItem extends Item {
 	public static ArmorMaterial ARMOR_MATERIAL = new ArmorMaterial(0, Map.of(ArmorType.BOOTS, 0, ArmorType.LEGGINGS, 0, ArmorType.CHESTPLATE, 0, ArmorType.HELMET, 0, ArmorType.BODY, 0), 9,
-			BuiltInRegistries.SOUND_EVENT.wrapAsHolder(SoundEvents.EMPTY), 0f, 0f, TagKey.create(Registries.ITEM, Identifier.parse("butchery:stray_necklace_repair_items")),
+			SoundEvents.ARMOR_EQUIP_LEATHER, 0f, 0f, TagKey.create(Registries.ITEM, Identifier.parse("butchery:stray_necklace_repair_items")),
 			ResourceKey.create(EquipmentAssets.ROOT_ID, Identifier.parse("butchery:stray_necklace")));
 
 	private StraynecklaceItem(Item.Properties properties) {

@@ -34,8 +34,8 @@ public class ButcheryModFluids {
 	public static class FluidsClientSideHandler {
 		@SubscribeEvent
 		public static void clientSetup(FMLClientSetupEvent event) {
-			FluidRenderingRegistry.register(BLOOD.get(), FLOWING_BLOOD.get(), bloodModel("blood"));
-			FluidRenderingRegistry.register(INFECTED_BLOOD.get(), FLOWING_INFECTED_BLOOD.get(), bloodModel("infected_blood"));
+			FluidRenderingRegistry.register(BLOOD.get(), bloodModel("blood"));
+			FluidRenderingRegistry.register(INFECTED_BLOOD.get(), bloodModel("infected_blood"));
 			FluidRenderingRegistry.setBlockTransparency(ButcheryModBlocks.BLOOD.get(), true);
 			FluidRenderingRegistry.setBlockTransparency(ButcheryModBlocks.INFECTED_BLOOD.get(), true);
 		}

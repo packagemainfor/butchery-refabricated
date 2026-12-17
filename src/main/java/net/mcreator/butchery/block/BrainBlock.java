@@ -5,7 +5,7 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.entity.BlockEntity;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.EntityBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.Level;
@@ -18,7 +18,7 @@ import net.minecraft.core.BlockPos;
 import net.mcreator.butchery.block.entity.BrainBlockEntity;
 public class BrainBlock extends Block implements EntityBlock {
 	public BrainBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.HONEY_BLOCK).strength(1f, 10f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
+		super(properties.sound(BlockSoundSets.HONEY_BLOCK).strength(1f, 10f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
 	}
 	@Override
 	public boolean propagatesSkylightDown(BlockState state) {

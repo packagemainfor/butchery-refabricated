@@ -113,7 +113,7 @@ public class ButcheryModVariables {
 			buffer.writeNbt(output.buildResult());
 		}, (RegistryFriendlyByteBuf buffer) -> {
 			PlayerVariablesSyncMessage message = new PlayerVariablesSyncMessage(new PlayerVariables());
-			message.data.deserialize(TagValueInput.create(ProblemReporter.DISCARDING, buffer.registryAccess(), buffer.readNbt()));
+			message.data.deserialize(TagValueInput.create(ProblemReporter.DISCARDING, buffer.registries(), buffer.readNbt()));
 			return message;
 		});
 

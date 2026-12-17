@@ -12,6 +12,6 @@ public class RegisterMenuScreensEvent extends Event {
 	}
 
 	public <M extends AbstractContainerMenu, U extends Screen & MenuAccess<M>> void register(MenuType<? extends M> type, MenuScreens.ScreenConstructor<M, U> constructor) {
-		MenuScreens.register(type, constructor);
+		MenuScreens.register((net.minecraft.core.WritableRegistry<net.minecraft.client.gui.screens.MenuScreens.ScreenConstructor<?, ?>>) net.minecraft.client.core.registries.BuiltInClientRegistries.MENU_SCREEN, type, constructor);
 	}
 }

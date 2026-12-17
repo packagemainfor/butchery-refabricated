@@ -5,7 +5,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.resources.Identifier;
 import net.minecraft.network.chat.Component;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 
@@ -37,47 +37,46 @@ public class MeatgrinderguiScreen extends AbstractContainerScreen<Meatgrindergui
 	private static final Identifier texture = Identifier.parse("butchery:textures/screens/meatgrindergui.png");
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTicks) {
-		super.extractRenderState(guiGraphics, mouseX, mouseY, partialTicks);
-		this.extractTooltip(guiGraphics, mouseX, mouseY);
+	public void extractRenderState(GuiGraphicsExtractor guiGraphics) {
+		super.extractRenderState(guiGraphics);
 	}
 
 	@Override
-	public void extractBackground(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTicks) {
-		guiGraphics.blit(RenderPipelines.GUI_TEXTURED, texture, this.leftPos, this.topPos, 0, 0, this.imageWidth, this.imageHeight, this.imageWidth, this.imageHeight);
-		guiGraphics.blit(RenderPipelines.GUI_TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_gui.png"), this.leftPos + 0, this.topPos + 0, 0, 0, 256, 256, 256, 256);
+	public void extractBackground(GuiGraphicsExtractor guiGraphics) {
+		guiGraphics.blit(GuiPipeline.TEXTURED, texture, this.leftPos, this.topPos, 0, 0, this.imageWidth, this.imageHeight, this.imageWidth, this.imageHeight);
+		guiGraphics.blit(GuiPipeline.TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_gui.png"), this.leftPos + 0, this.topPos + 0, 0, 0, 256, 256, 256, 256);
 		if (Meatgrinderprogressdisplay0Procedure.execute(world, x, y, z)) {
-			guiGraphics.blit(RenderPipelines.GUI_TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_0.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
+			guiGraphics.blit(GuiPipeline.TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_0.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
 		}
 		if (Meatgrinderprogressdisplay1Procedure.execute(world, x, y, z)) {
-			guiGraphics.blit(RenderPipelines.GUI_TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_1.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
+			guiGraphics.blit(GuiPipeline.TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_1.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
 		}
 		if (Meatgrinderprogressdisplay2Procedure.execute(world, x, y, z)) {
-			guiGraphics.blit(RenderPipelines.GUI_TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_2.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
+			guiGraphics.blit(GuiPipeline.TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_2.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
 		}
 		if (Meatgrinderprogressdisplay3Procedure.execute(world, x, y, z)) {
-			guiGraphics.blit(RenderPipelines.GUI_TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_3.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
+			guiGraphics.blit(GuiPipeline.TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_3.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
 		}
 		if (Meatgrinderprogressdisplay4Procedure.execute(world, x, y, z)) {
-			guiGraphics.blit(RenderPipelines.GUI_TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_4.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
+			guiGraphics.blit(GuiPipeline.TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_4.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
 		}
 		if (Meatgrinderprogressdisplay5Procedure.execute(world, x, y, z)) {
-			guiGraphics.blit(RenderPipelines.GUI_TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_5.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
+			guiGraphics.blit(GuiPipeline.TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_5.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
 		}
 		if (Meatgrinderprogressdisplay6Procedure.execute(world, x, y, z)) {
-			guiGraphics.blit(RenderPipelines.GUI_TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_6.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
+			guiGraphics.blit(GuiPipeline.TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_6.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
 		}
 		if (Meatgrinderprogressdisplay7Procedure.execute(world, x, y, z)) {
-			guiGraphics.blit(RenderPipelines.GUI_TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_7.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
+			guiGraphics.blit(GuiPipeline.TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_7.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
 		}
 		if (Meatgrinderprogressdisplay8Procedure.execute(world, x, y, z)) {
-			guiGraphics.blit(RenderPipelines.GUI_TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_8.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
+			guiGraphics.blit(GuiPipeline.TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_8.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
 		}
 		if (Meatgrinderprogressdisplay9Procedure.execute(world, x, y, z)) {
-			guiGraphics.blit(RenderPipelines.GUI_TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_9.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
+			guiGraphics.blit(GuiPipeline.TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_9.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
 		}
 		if (MEATGRINDERPROGRESSDEFAULTProcedure.execute(world, x, y, z)) {
-			guiGraphics.blit(RenderPipelines.GUI_TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_0.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
+			guiGraphics.blit(GuiPipeline.TEXTURED, Identifier.parse("butchery:textures/screens/meat_grinder_0.png"), this.leftPos + 67, this.topPos + 42, 0, 0, 37, 27, 37, 27);
 		}
 	}
 
@@ -91,7 +90,7 @@ public class MeatgrinderguiScreen extends AbstractContainerScreen<Meatgrindergui
 	}
 
 	@Override
-	protected void extractLabels(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY) {
+	protected void extractLabels(GuiGraphicsExtractor guiGraphics) {
 		guiGraphics.text(this.font, Component.translatable("gui.butchery.meatgrindergui.label_meat_grinder"), 57, 4, -12829636, false);
 	}
 

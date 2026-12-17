@@ -1,4 +1,4 @@
-# Butchery - Fabric 26.3 port report
+# Butchery - Fabric 26.4 port report
 
 Community Fabric port of Butchery by Jmods. The original mod and its assets are
 All Rights Reserved by Jmods; this repository is a port of that work, published
@@ -9,15 +9,46 @@ under GPL-3.0 with Jmods' permission as detailed in [README.md](README.md#credit
 
 | | |
 |---|---|
-| Build | `gradlew build` succeeds -> `build/libs/butchery-26.3-1.0.1.jar` |
-| Dev client | boots and loads a world (quick-play); 0 model bake failures, 0 missing models, no mod exceptions |
-| Dev server | starts and generates a world |
+| Build | `gradlew build` succeeds -> `build/libs/butchery-26.4-1.0.0.jar` |
+| Dev client | reaches `Sound engine started` and bakes all atlases; 0 model bake failures, 0 mod exceptions |
+| Dev server | reaches `Done`, generates a world; 0 ERROR lines |
 | Sources | all Java sources of the 1.21.8 NeoForge version ported |
 | Resources | all data and asset files migrated |
 
-Toolchain: Minecraft 26.3, Fabric Loader 0.20.1, Fabric API 0.169.0+26.3,
-Loom 1.19.7, Gradle 9.8.2, Java 25 (Mojang mappings), JEI 31.25.0.136
+Toolchain: Minecraft 26.4, Fabric Loader 0.20.1, Fabric API 0.169.4+26.4,
+Loom 1.19.7, Gradle 9.8.2, Java 25 (Mojang mappings), JEI 32.5.0.12
 (compile only).
+
+## What changed for 26.4
+
+- **Blocks:** `SoundType` was replaced by `BlockSoundSet` resource keys in
+  `net.minecraft.world.level.block.sounds.BlockSoundSets` (e.g. `WOOD`,
+  `HONEY_BLOCK`, `BONE_BLOCK`); the old empty sound became `Properties.noSound()`.
+- **Misc:** `SoundEvents.EMPTY` was removed; armour materials now use a
+  `Holder<SoundEvent>` directly (`ARMOR_EQUIP_LEATHER`). `BlockEntity#getUpdateTag`
+  takes a `HolderGetter.Provider` instead of `HolderLookup.Provider`.
+- **Menus:** `Slot` takes a `Slot.Section` (inventory/hotbar/container), and
+  `MenuScreens` screen constructors are registered in the client registry
+  `BuiltInClientRegistries.MENU_SCREEN`.
+- **Client rendering:** `GuiGraphics` became `GuiGraphicsExtractor`. The render
+  hooks take only that argument, tooltips are now collected by the base screen,
+  and `RenderPipelines.GUI_TEXTURED` became `GuiPipeline.TEXTURED`. Entity and
+  block-entity renderer registration moved to the vanilla client registries.
+- **Item models:** the item-model and numeric-property codec maps became
+  registries, so the two mixins register codecs through `WritableRegistry`
+  instead of shadowing an `ID_MAPPER` field.
+- **Fluids:** `FlowingFluid` no longer needs separate `Source`/`Flowing` fluid
+  instances and handles the `SOURCE`/`LEVEL` state itself; `getBucket` returns a
+  `ResourceKey<Item>`, `canBeReplacedWith` takes a `FluidState`, and Fabric's
+  fluid renderer takes only the still fluid. The now-duplicated `LEVEL` state
+  addition was removed.
+- **Networking and commands:** `RegistryFriendlyByteBuf#registryAccess` became
+  `registries()`, and command permission checks use
+  `Commands.hasPermission(new PermissionCheck.Require(...))`.
+- **Data:** eight armour repair-item tags referenced by the mod but never
+  shipped were added so 26.4's eager tag validation does not abort server load.
+
+The detailed 26.2 -> 26.3 notes are kept below for reference.
 
 ## What changed for 26.3
 
@@ -67,10 +98,11 @@ Loom 1.19.7, Gradle 9.8.2, Java 25 (Mojang mappings), JEI 31.25.0.136
 - **Gameplay needs a human pass.** Automated checks only prove that it builds,
   boots, opens a world and logs no mod exceptions. Armor and fluid visuals and
   the in-game interactions were not verified by eye.
-- **16 "Missing textures in model" warnings** remain in the client log (the
-  same set as the 26.2 build). They come from models that reference textures
-  which do not exist in the assets (break particles, empty texture names).
-  None of them prevent a model from baking.
+- **12 "Missing textures in model" warnings** remain in the client log. They
+  come from models that reference textures which do not exist in the assets
+  (break particles, empty texture names). None of them prevent a model from
+  baking. The client's only ERROR line is the host's ReShade DLL failing to
+  load, unrelated to the mod.
 
 ## Reproducing
 

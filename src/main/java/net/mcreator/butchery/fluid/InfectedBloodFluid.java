@@ -42,7 +42,6 @@ public abstract class InfectedBloodFluid extends BaseFlowingFluid {
 	public static class Flowing extends InfectedBloodFluid {
 		protected void createFluidStateDefinition(StateDefinition.Builder<Fluid, FluidState> builder) {
 			super.createFluidStateDefinition(builder);
-			builder.add(LEVEL);
 		}
 
 		public int getAmount(FluidState state) {

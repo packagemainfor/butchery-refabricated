@@ -11,7 +11,7 @@ import net.mcreator.butchery.compat.neoforgeapi.api.distmarker.Dist;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.resources.Identifier;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.client.Minecraft;
 
 import net.mcreator.butchery.procedures.HammerhintoverlayProcedure;
@@ -34,7 +34,7 @@ public class HammerhintOverlay {
 			z = entity.getZ();
 		}
 		if (HammerhintoverlayProcedure.execute(world, entity)) {
-			event.getGuiGraphics().blit(RenderPipelines.GUI_TEXTURED, Identifier.parse("butchery:textures/screens/hammer_overlay.png"), w / 2 + -479, h / 2 + -267, 0, 0, 960, 540, 960, 540);
+			event.getGuiGraphics().blit(GuiPipeline.TEXTURED, Identifier.parse("butchery:textures/screens/hammer_overlay.png"), w / 2 + -479, h / 2 + -267, 0, 0, 960, 540, 960, 540);
 
 		}
 	}

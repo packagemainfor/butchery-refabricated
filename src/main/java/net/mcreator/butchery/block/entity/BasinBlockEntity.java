@@ -57,7 +57,7 @@ public class BasinBlockEntity extends RandomizableContainerBlockEntity implement
 	}
 
 	@Override
-	public CompoundTag getUpdateTag(HolderLookup.Provider lookupProvider) {
+	public CompoundTag getUpdateTag(net.minecraft.core.HolderGetter.Provider lookupProvider) {
 		return this.saveWithFullMetadata(lookupProvider);
 	}
 

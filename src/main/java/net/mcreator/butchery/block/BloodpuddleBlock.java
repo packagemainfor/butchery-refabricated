@@ -2,6 +2,7 @@ package net.mcreator.butchery.block;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.BlockState;
@@ -28,7 +29,7 @@ public class BloodpuddleBlock extends FallingBlock implements EntityBlock {
 		return blockstate.getMapColor(world, pos).col;
 	}
 	public BloodpuddleBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.SLIME_BLOCK).strength(-1, 3600000).noCollision().speedFactor(0.7f).noOcclusion().randomTicks().isRedstoneConductor((bs, br, bp) -> false).replaceable());
+		super(properties.sound(BlockSoundSets.SLIME_BLOCK).strength(-1, 3600000).noCollision().speedFactor(0.7f).noOcclusion().randomTicks().isRedstoneConductor((bs, br, bp) -> false).replaceable());
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH));
 	}
 	@Override
