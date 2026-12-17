@@ -20,6 +20,7 @@ import net.minecraft.client.renderer.rendertype.RenderType;
 import net.minecraft.client.renderer.SubmitNodeCollector;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.animation.KeyframeAnimation;
+import net.minecraft.world.entity.AnimationState;
 
 import net.mcreator.butchery.procedures.Ravageranimationcondition5Procedure;
 import net.mcreator.butchery.procedures.Ravageranimationcondition4Procedure;
@@ -53,6 +54,11 @@ public class RavagerRenderer implements BlockEntityRenderer<RavagerBlockEntity, 
 	private void updateRenderState(RavagerBlockEntity blockEntity, float partialTick, RenderState renderState) {
 		int tickCount = (int) blockEntity.getLevel().getGameTime();
 		renderState.living.ageInTicks = tickCount + partialTick;
+		renderState.animationState0 = blockEntity.animationState0;
+		renderState.animationState1 = blockEntity.animationState1;
+		renderState.animationState2 = blockEntity.animationState2;
+		renderState.animationState3 = blockEntity.animationState3;
+		renderState.animationState4 = blockEntity.animationState4;
 		blockEntity.animationState0.animateWhen(Ravageranimationcondition1Procedure.execute(blockEntity.getLevel(), blockEntity.getBlockPos().getX(), blockEntity.getBlockPos().getY(), blockEntity.getBlockPos().getZ()), tickCount);
 		blockEntity.animationState1.animateWhen(Ravageranimationcondition2Procedure.execute(blockEntity.getLevel(), blockEntity.getBlockPos().getX(), blockEntity.getBlockPos().getY(), blockEntity.getBlockPos().getZ()), tickCount);
 		blockEntity.animationState2.animateWhen(Ravageranimationcondition3Procedure.execute(blockEntity.getLevel(), blockEntity.getBlockPos().getX(), blockEntity.getBlockPos().getY(), blockEntity.getBlockPos().getZ()), tickCount);
@@ -85,7 +91,7 @@ public class RavagerRenderer implements BlockEntityRenderer<RavagerBlockEntity, 
 			case SOUTH -> poseStack.mulPose(new org.joml.Matrix4f().rotation(Axis.YP.rotationDegrees(180)));
 		}
 		poseStack.translate(0, -1, 0);
-		model.setupBlockEntityAnim(null, renderState.living);
+		model.setupBlockEntityAnim(renderState);
 		renderer.submitModel(model, renderState.living, poseStack, RenderTypes.entityCutout(texture), renderState.lightCoords, 0, -1);
 		poseStack.popPose();
 	}
@@ -111,19 +117,24 @@ public class RavagerRenderer implements BlockEntityRenderer<RavagerBlockEntity, 
 			this.keyframeAnimation4 = ravager_leg_4Animation.ravager_leg_4.bake(root);
 		}
 
-		public void setupBlockEntityAnim(RavagerBlockEntity blockEntity, LivingEntityRenderState state) {
+		public void setupBlockEntityAnim(RenderState renderState) {
 			this.root().getAllParts().forEach(ModelPart::resetPose);
-			this.keyframeAnimation0.apply(blockEntity.animationState0, state.ageInTicks, 1f);
-			this.keyframeAnimation1.apply(blockEntity.animationState1, state.ageInTicks, 1f);
-			this.keyframeAnimation2.apply(blockEntity.animationState2, state.ageInTicks, 1f);
-			this.keyframeAnimation3.apply(blockEntity.animationState3, state.ageInTicks, 1f);
-			this.keyframeAnimation4.apply(blockEntity.animationState4, state.ageInTicks, 1f);
-			super.setupAnim(state);
+			this.keyframeAnimation0.apply(renderState.animationState0, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation1.apply(renderState.animationState1, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation2.apply(renderState.animationState2, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation3.apply(renderState.animationState3, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation4.apply(renderState.animationState4, renderState.living.ageInTicks, 1f);
+			super.setupAnim(renderState.living);
 		}
 	}
 
 	public static class RenderState extends BlockEntityRenderState {
 		final LivingEntityRenderState living = new LivingEntityRenderState();
 		BlockState blockState;
+		AnimationState animationState0;
+		AnimationState animationState1;
+		AnimationState animationState2;
+		AnimationState animationState3;
+		AnimationState animationState4;
 	}
 }
