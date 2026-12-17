@@ -9,7 +9,7 @@ under GPL-3.0 with Jmods' permission as detailed in [README.md](README.md#credit
 
 | | |
 |---|---|
-| Build | `gradlew build` succeeds -> `build/libs/butchery-26.2-1.0.0.jar` |
+| Build | `gradlew build` succeeds -> `build/libs/butchery-26.2-1.0.1.jar` |
 | Dev client | boots and loads a world; 0 model bake failures, 0 missing models, 0 Butchery texture-load errors, no mod exceptions |
 | Sources | all Java sources of the 1.21.8 NeoForge version ported |
 | Resources | all data and asset files migrated |
