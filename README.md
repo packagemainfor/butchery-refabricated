@@ -1,4 +1,4 @@
-# Butchery - Fabric 26.2 port
+# Butchery - Fabric port
 
 A community Fabric port of [Butchery](https://modrinth.com/mod/butchery) by
 **Jmods** ([source](https://github.com/MC-jmods/Butchery)), built for
@@ -56,7 +56,7 @@ cd butchery-refabricated
 ./gradlew build
 ```
 
-The jar is written to `build/libs/butchery-26.2-1.0.1.jar`.
+The jar is written to `build/libs/butchery-26.2-1.0.3.jar`.
 
 A JDK 25 toolchain is required (`java.toolchain.languageVersion = 25` in
 `build.gradle`). If `org.gradle.java.installations` is not configured, point

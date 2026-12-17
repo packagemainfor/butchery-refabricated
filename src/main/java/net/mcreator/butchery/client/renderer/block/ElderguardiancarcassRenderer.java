@@ -18,6 +18,7 @@ import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;
 import net.minecraft.client.renderer.rendertype.RenderType;
 import net.minecraft.client.renderer.SubmitNodeCollector;
+import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.animation.KeyframeAnimation;
 import net.minecraft.world.entity.AnimationState;
@@ -88,7 +89,7 @@ public class ElderguardiancarcassRenderer implements BlockEntityRenderer<Eldergu
 		}
 		poseStack.translate(0, -1, 0);
 		model.setupBlockEntityAnim(renderState);
-		renderer.submitModel(model, renderState.living, poseStack, RenderTypes.entityCutout(texture), renderState.lightCoords, 0, -1, renderState.breakProgress);
+		renderer.submitModel(model, renderState.living, poseStack, RenderTypes.entityCutout(texture), renderState.lightCoords, OverlayTexture.NO_OVERLAY, 0, renderState.breakProgress);
 		poseStack.popPose();
 	}
 
