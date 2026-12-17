@@ -18,6 +18,7 @@ import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;
 import net.minecraft.client.renderer.rendertype.RenderType;
 import net.minecraft.client.renderer.SubmitNodeCollector;
+import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.client.model.geom.ModelPart;
 
 import net.mcreator.butchery.init.ButcheryModBlockEntities;
@@ -70,7 +71,7 @@ public class Enderdragoncut6Renderer implements BlockEntityRenderer<Enderdragonc
 		}
 		poseStack.translate(0, -1, 0);
 		model.setupBlockEntityAnim(renderState.living);
-		renderer.submitModel(model, renderState.living, poseStack, RenderTypes.entityCutout(texture), renderState.lightCoords, 0, -1);
+		renderer.submitModel(model, renderState.living, poseStack, RenderTypes.entityCutout(texture), renderState.lightCoords, OverlayTexture.NO_OVERLAY, 0);
 		poseStack.popPose();
 	}
 

@@ -22,7 +22,7 @@ public class RegisterClientExtensionsEvent extends Event {
 				}
 				Identifier texture = extensions.getArmorTexture(stack, null, null, null);
 				armorModel.setupAnim(renderState);
-				collector.submitModel(armorModel, renderState, poseStack, RenderTypes.armorCutoutNoCull(texture), light, OverlayTexture.NO_OVERLAY, -1);
+				collector.submitModel(armorModel, renderState, poseStack, RenderTypes.armorCutoutNoCull(texture), light, OverlayTexture.NO_OVERLAY, 0);
 			}, item);
 		}
 	}
