@@ -20,6 +20,7 @@ import net.minecraft.client.renderer.rendertype.RenderType;
 import net.minecraft.client.renderer.SubmitNodeCollector;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.animation.KeyframeAnimation;
+import net.minecraft.world.entity.AnimationState;
 
 import net.mcreator.butchery.procedures.WitherConditionProcedure;
 import net.mcreator.butchery.init.ButcheryModBlockEntities;
@@ -45,6 +46,7 @@ public class WithercarcassRenderer implements BlockEntityRenderer<WithercarcassB
 	private void updateRenderState(WithercarcassBlockEntity blockEntity, float partialTick, RenderState renderState) {
 		int tickCount = (int) blockEntity.getLevel().getGameTime();
 		renderState.living.ageInTicks = tickCount + partialTick;
+		renderState.animationState0 = blockEntity.animationState0;
 		blockEntity.animationState0.animateWhen(WitherConditionProcedure.execute(blockEntity.getLevel(), blockEntity.getBlockPos().getX(), blockEntity.getBlockPos().getY(), blockEntity.getBlockPos().getZ()), tickCount);
 	}
 
@@ -73,7 +75,7 @@ public class WithercarcassRenderer implements BlockEntityRenderer<WithercarcassB
 			case SOUTH -> poseStack.mulPose(Axis.YP.rotationDegrees(180));
 		}
 		poseStack.translate(0, -1, 0);
-		model.setupBlockEntityAnim(null, renderState.living);
+		model.setupBlockEntityAnim(renderState);
 		renderer.submitModel(model, renderState.living, poseStack, RenderTypes.entityCutout(texture), renderState.lightCoords, 0, -1, renderState.breakProgress);
 		poseStack.popPose();
 	}
@@ -91,15 +93,16 @@ public class WithercarcassRenderer implements BlockEntityRenderer<WithercarcassB
 			this.keyframeAnimation0 = wither_carcassAnimation.shrink.bake(root);
 		}
 
-		public void setupBlockEntityAnim(WithercarcassBlockEntity blockEntity, LivingEntityRenderState state) {
+		public void setupBlockEntityAnim(RenderState renderState) {
 			this.root().getAllParts().forEach(ModelPart::resetPose);
-			this.keyframeAnimation0.apply(blockEntity.animationState0, state.ageInTicks, 1f);
-			super.setupAnim(state);
+			this.keyframeAnimation0.apply(renderState.animationState0, renderState.living.ageInTicks, 1f);
+			super.setupAnim(renderState.living);
 		}
 	}
 
 	public static class RenderState extends BlockEntityRenderState {
 		final LivingEntityRenderState living = new LivingEntityRenderState();
 		BlockState blockState;
+		AnimationState animationState0;
 	}
 }

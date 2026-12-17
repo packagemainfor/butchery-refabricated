@@ -69,7 +69,7 @@ public class Enderdragoncut13Renderer implements BlockEntityRenderer<Enderdragon
 			case SOUTH -> poseStack.mulPose(Axis.YP.rotationDegrees(180));
 		}
 		poseStack.translate(0, -1, 0);
-		model.setupBlockEntityAnim(null, renderState.living);
+		model.setupBlockEntityAnim(renderState.living);
 		renderer.submitModel(model, renderState.living, poseStack, RenderTypes.entityCutout(texture), renderState.lightCoords, 0, -1, renderState.breakProgress);
 		poseStack.popPose();
 	}
@@ -84,7 +84,7 @@ public class Enderdragoncut13Renderer implements BlockEntityRenderer<Enderdragon
 			super(root);
 		}
 
-		public void setupBlockEntityAnim(Enderdragoncut13BlockEntity blockEntity, LivingEntityRenderState state) {
+		public void setupBlockEntityAnim(LivingEntityRenderState state) {
 			this.root().getAllParts().forEach(ModelPart::resetPose);
 			super.setupAnim(state);
 		}

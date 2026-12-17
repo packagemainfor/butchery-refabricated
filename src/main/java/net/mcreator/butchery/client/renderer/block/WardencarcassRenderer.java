@@ -20,6 +20,7 @@ import net.minecraft.client.renderer.rendertype.RenderType;
 import net.minecraft.client.renderer.SubmitNodeCollector;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.animation.KeyframeAnimation;
+import net.minecraft.world.entity.AnimationState;
 
 import net.mcreator.butchery.procedures.Wardenanimationcondition4Procedure;
 import net.mcreator.butchery.procedures.Wardenanimationcondition3Procedure;
@@ -51,6 +52,10 @@ public class WardencarcassRenderer implements BlockEntityRenderer<WardencarcassB
 	private void updateRenderState(WardencarcassBlockEntity blockEntity, float partialTick, RenderState renderState) {
 		int tickCount = (int) blockEntity.getLevel().getGameTime();
 		renderState.living.ageInTicks = tickCount + partialTick;
+		renderState.animationState0 = blockEntity.animationState0;
+		renderState.animationState1 = blockEntity.animationState1;
+		renderState.animationState2 = blockEntity.animationState2;
+		renderState.animationState3 = blockEntity.animationState3;
 		blockEntity.animationState0.animateWhen(Wardenanimationcondition1Procedure.execute(blockEntity.getLevel(), blockEntity.getBlockPos().getX(), blockEntity.getBlockPos().getY(), blockEntity.getBlockPos().getZ()), tickCount);
 		blockEntity.animationState1.animateWhen(Wardenanimationcondition2Procedure.execute(blockEntity.getLevel(), blockEntity.getBlockPos().getX(), blockEntity.getBlockPos().getY(), blockEntity.getBlockPos().getZ()), tickCount);
 		blockEntity.animationState2.animateWhen(Wardenanimationcondition3Procedure.execute(blockEntity.getLevel(), blockEntity.getBlockPos().getX(), blockEntity.getBlockPos().getY(), blockEntity.getBlockPos().getZ()), tickCount);
@@ -82,7 +87,7 @@ public class WardencarcassRenderer implements BlockEntityRenderer<WardencarcassB
 			case SOUTH -> poseStack.mulPose(Axis.YP.rotationDegrees(180));
 		}
 		poseStack.translate(0, -1, 0);
-		model.setupBlockEntityAnim(null, renderState.living);
+		model.setupBlockEntityAnim(renderState);
 		renderer.submitModel(model, renderState.living, poseStack, RenderTypes.entityCutout(texture), renderState.lightCoords, 0, -1, renderState.breakProgress);
 		poseStack.popPose();
 	}
@@ -106,18 +111,22 @@ public class WardencarcassRenderer implements BlockEntityRenderer<WardencarcassB
 			this.keyframeAnimation3 = warden_bodylessAnimation.bodyless.bake(root);
 		}
 
-		public void setupBlockEntityAnim(WardencarcassBlockEntity blockEntity, LivingEntityRenderState state) {
+		public void setupBlockEntityAnim(RenderState renderState) {
 			this.root().getAllParts().forEach(ModelPart::resetPose);
-			this.keyframeAnimation0.apply(blockEntity.animationState0, state.ageInTicks, 1f);
-			this.keyframeAnimation1.apply(blockEntity.animationState1, state.ageInTicks, 1f);
-			this.keyframeAnimation2.apply(blockEntity.animationState2, state.ageInTicks, 1f);
-			this.keyframeAnimation3.apply(blockEntity.animationState3, state.ageInTicks, 1f);
-			super.setupAnim(state);
+			this.keyframeAnimation0.apply(renderState.animationState0, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation1.apply(renderState.animationState1, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation2.apply(renderState.animationState2, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation3.apply(renderState.animationState3, renderState.living.ageInTicks, 1f);
+			super.setupAnim(renderState.living);
 		}
 	}
 
 	public static class RenderState extends BlockEntityRenderState {
 		final LivingEntityRenderState living = new LivingEntityRenderState();
 		BlockState blockState;
+		AnimationState animationState0;
+		AnimationState animationState1;
+		AnimationState animationState2;
+		AnimationState animationState3;
 	}
 }

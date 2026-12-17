@@ -20,6 +20,7 @@ import net.minecraft.client.renderer.rendertype.RenderType;
 import net.minecraft.client.renderer.SubmitNodeCollector;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.animation.KeyframeAnimation;
+import net.minecraft.world.entity.AnimationState;
 
 import net.mcreator.butchery.procedures.*;
 import net.mcreator.butchery.init.ButcheryModBlockEntities;
@@ -45,6 +46,16 @@ public class DrainedsniffercarcassblockRenderer implements BlockEntityRenderer<D
 	private void updateRenderState(DrainedsniffercarcassblockBlockEntity blockEntity, float partialTick, RenderState renderState) {
 		int tickCount = (int) blockEntity.getLevel().getGameTime();
 		renderState.living.ageInTicks = tickCount + partialTick;
+		renderState.animationState0 = blockEntity.animationState0;
+		renderState.animationState1 = blockEntity.animationState1;
+		renderState.animationState2 = blockEntity.animationState2;
+		renderState.animationState3 = blockEntity.animationState3;
+		renderState.animationState4 = blockEntity.animationState4;
+		renderState.animationState5 = blockEntity.animationState5;
+		renderState.animationState6 = blockEntity.animationState6;
+		renderState.animationState7 = blockEntity.animationState7;
+		renderState.animationState8 = blockEntity.animationState8;
+		renderState.animationState9 = blockEntity.animationState9;
 		blockEntity.animationState0.animateWhen(Snifferanimationcondition1Procedure.execute(blockEntity.getLevel(), blockEntity.getBlockPos().getX(), blockEntity.getBlockPos().getY(), blockEntity.getBlockPos().getZ()), tickCount);
 		blockEntity.animationState1.animateWhen(Snifferanimationcondition2Procedure.execute(blockEntity.getLevel(), blockEntity.getBlockPos().getX(), blockEntity.getBlockPos().getY(), blockEntity.getBlockPos().getZ()), tickCount);
 		blockEntity.animationState2.animateWhen(Snifferanimationcondition3Procedure.execute(blockEntity.getLevel(), blockEntity.getBlockPos().getX(), blockEntity.getBlockPos().getY(), blockEntity.getBlockPos().getZ()), tickCount);
@@ -82,7 +93,7 @@ public class DrainedsniffercarcassblockRenderer implements BlockEntityRenderer<D
 			case SOUTH -> poseStack.mulPose(Axis.YP.rotationDegrees(180));
 		}
 		poseStack.translate(0, -1, 0);
-		model.setupBlockEntityAnim(null, renderState.living);
+		model.setupBlockEntityAnim(renderState);
 		renderer.submitModel(model, renderState.living, poseStack, RenderTypes.entityCutout(texture), renderState.lightCoords, 0, -1, renderState.breakProgress);
 		poseStack.popPose();
 	}
@@ -118,24 +129,34 @@ public class DrainedsniffercarcassblockRenderer implements BlockEntityRenderer<D
 			this.keyframeAnimation9 = hanging_sniffer_anim_cut_2Animation.cut_2.bake(root);
 		}
 
-		public void setupBlockEntityAnim(DrainedsniffercarcassblockBlockEntity blockEntity, LivingEntityRenderState state) {
+		public void setupBlockEntityAnim(RenderState renderState) {
 			this.root().getAllParts().forEach(ModelPart::resetPose);
-			this.keyframeAnimation0.apply(blockEntity.animationState0, state.ageInTicks, 1f);
-			this.keyframeAnimation1.apply(blockEntity.animationState1, state.ageInTicks, 1f);
-			this.keyframeAnimation2.apply(blockEntity.animationState2, state.ageInTicks, 1f);
-			this.keyframeAnimation3.apply(blockEntity.animationState3, state.ageInTicks, 1f);
-			this.keyframeAnimation4.apply(blockEntity.animationState4, state.ageInTicks, 1f);
-			this.keyframeAnimation5.apply(blockEntity.animationState5, state.ageInTicks, 1f);
-			this.keyframeAnimation6.apply(blockEntity.animationState6, state.ageInTicks, 1f);
-			this.keyframeAnimation7.apply(blockEntity.animationState7, state.ageInTicks, 1f);
-			this.keyframeAnimation8.apply(blockEntity.animationState8, state.ageInTicks, 1f);
-			this.keyframeAnimation9.apply(blockEntity.animationState9, state.ageInTicks, 1f);
-			super.setupAnim(state);
+			this.keyframeAnimation0.apply(renderState.animationState0, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation1.apply(renderState.animationState1, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation2.apply(renderState.animationState2, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation3.apply(renderState.animationState3, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation4.apply(renderState.animationState4, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation5.apply(renderState.animationState5, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation6.apply(renderState.animationState6, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation7.apply(renderState.animationState7, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation8.apply(renderState.animationState8, renderState.living.ageInTicks, 1f);
+			this.keyframeAnimation9.apply(renderState.animationState9, renderState.living.ageInTicks, 1f);
+			super.setupAnim(renderState.living);
 		}
 	}
 
 	public static class RenderState extends BlockEntityRenderState {
 		final LivingEntityRenderState living = new LivingEntityRenderState();
 		BlockState blockState;
+		AnimationState animationState0;
+		AnimationState animationState1;
+		AnimationState animationState2;
+		AnimationState animationState3;
+		AnimationState animationState4;
+		AnimationState animationState5;
+		AnimationState animationState6;
+		AnimationState animationState7;
+		AnimationState animationState8;
+		AnimationState animationState9;
 	}
 }
